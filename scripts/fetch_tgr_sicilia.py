@@ -24,10 +24,11 @@ PLAYLIST_FILE = "tgr_sicilia.m3u"
 LOGO = "https://i.ibb.co/rRjXmMZQ/images.jpg"
 
 PAGE_URL = "https://www.rainews.it/tgr/sicilia/notiziari"
+ARCHIVE_URL = "https://www.rainews.it/tgr/sicilia/notiziari/tgr/archivio"
 # Usato solo per ripulire le vecchie voci del Worker dalla playlist
 WORKER_URL = "https://tgrsicilia.xer94x.workers.dev/stream.m3u8"
 MAX_VOD = 50
-MAX_CANDIDATES = 15
+MAX_CANDIDATES = 20
 
 TZ_IT = ZoneInfo("Europe/Rome")
 
@@ -122,6 +123,16 @@ def extract_urls(text, soup=None):
 def collect_candidates():
     """Raccoglie gli URL dei video presenti nella pagina notiziari."""
     urls = []
+    # Archivio TGR (solo edizioni 14:00/19:30) per primo, poi la pagina notiziari
+    for src in (ARCHIVE_URL,):
+        try:
+            ra = requests.get(src, headers=HEADERS, timeout=20)
+            ra.raise_for_status()
+            found = extract_urls(ra.text, BeautifulSoup(ra.text, "html.parser"))
+            print(f"  📚 Archivio: {len(found)} URL trovati")
+            urls += found
+        except Exception as e:
+            print(f"  ⚠️  Errore archivio: {e}")
     try:
         r = requests.get(PAGE_URL, headers=HEADERS, timeout=20)
         r.raise_for_status()
@@ -223,16 +234,16 @@ def get_latest_vods():
         if not stream or is_excluded(stream):
             continue
 
-        if desc is not None and INCLUDE_DESC not in desc.lower():
-            print(f"  ⏭️  Saltato (non TGR Sicilia): {desc}")
+        # Senza description non si può verificare che sia TGR Sicilia: scarta
+        if not desc or INCLUDE_DESC not in desc.lower():
+            print(f"  ⏭️  Saltato (non TGR Sicilia o description assente): {desc!r}")
             continue
 
         dt = parse_desc(desc)
-        if dt:
-            title = format_title(dt)
-        else:
-            print(f"  ⚠️  Data non ricavabile (description={desc!r}), uso la data di oggi")
-            title = data_italiana()
+        if not dt:
+            print(f"  ⏭️  Saltato (data non ricavabile): {desc!r}")
+            continue
+        title = format_title(dt)
         print(f"  📺 Trovato: {title}")
         results.append((dt, stream, title))
 
@@ -274,6 +285,10 @@ def update_playlist(vods):
             continue
         if is_excluded(url):
             print(f"  🗑️  Rimossa rubrica dalla playlist: {extinf[-40:]}")
+            continue
+        # Voci senza orario nel titolo = vecchio fallback, non verificate
+        if " - ore " not in extinf:
+            print(f"  🗑️  Rimossa voce non verificata: {extinf[-40:]}")
             continue
         entries.append((extinf, url))
 
@@ -320,9 +335,6 @@ def main():
         sys.exit(1)
     update_playlist(vods)
 
-
-if __name__ == "__main__":
-    main()
 
 if __name__ == "__main__":
     main()
