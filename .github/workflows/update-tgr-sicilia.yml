@@ -3,7 +3,7 @@ name: Update TGR Sicilia Playlist
 # aggiornato: 2026-08-01
 on:
   schedule:
-    - cron: '*/15 7-23 * * *'   # ogni 15 min, dalle 07:00 alle 23:45 UTC
+    - cron: '*/15 * * * *'   # ogni 15 min, 24 ore su 24
   workflow_dispatch:
 
 concurrency:
