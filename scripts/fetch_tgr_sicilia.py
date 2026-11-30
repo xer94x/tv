@@ -1,22 +1,21 @@
 """
 fetch_tgr_sicilia.py
 
-Recupera l'ultimo VOD del TGR Sicilia dall'API JSON di rainews.it
-e lo aggiunge in cima alla playlist senza sovrascrivere le puntate precedenti.
+Recupera le ultime edizioni VOD del TGR Sicilia da rainews.it e le aggiunge
+in cima alla playlist senza sovrascrivere le puntate precedenti.
 
-Ordine finale playlist:
-1) Ultime puntate VOD (più recente in alto)
-2) Puntate più vecchie
-
-Eventuali vecchie voci del Worker Cloudflare ("Ultima Puntata") vengono
-rimosse automaticamente dalla playlist.
+La data/ora di ogni puntata NON viene più presa dall'orologio, ma dal campo
+"description" del JSON del relinker Rai, che ha la forma:
+    watchfolder_TGRREGIONESicilia_1930_20261129.mp4  ->  29 novembre 2026, ore 19:30
 
 Dipendenze: requests, beautifulsoup4
 """
 
+import html
 import re
 import sys
-from datetime import datetime, timezone, timedelta
+from datetime import datetime
+from zoneinfo import ZoneInfo
 
 import requests
 from bs4 import BeautifulSoup
@@ -24,18 +23,25 @@ from bs4 import BeautifulSoup
 PLAYLIST_FILE = "tgr_sicilia.m3u"
 LOGO = "https://i.ibb.co/rRjXmMZQ/images.jpg"
 
-API_URL = "https://www.rainews.it/tgr/sicilia/notiziari.json"
+PAGE_URL = "https://www.rainews.it/tgr/sicilia/notiziari"
 # Usato solo per ripulire le vecchie voci del Worker dalla playlist
 WORKER_URL = "https://tgrsicilia.xer94x.workers.dev/stream.m3u8"
 MAX_VOD = 50
+MAX_CANDIDATES = 15
 
-# Rubriche/programmi da escludere (non sono il TG Sicilia)
+TZ_IT = ZoneInfo("Europe/Rome")
+
+MESI = [
+    "gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno",
+    "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre",
+]
+
+# Una puntata è valida solo se la description contiene questa stringa
+# (esclude Buongiorno Italia, Buongiorno Regione, GR Regionale, ...)
+INCLUDE_DESC = "tgrregionesicilia"
+
+# Filtro di sicurezza sugli URL
 EXCLUDE_KEYWORDS = ("buongiorno", "rubriche")
-
-
-def is_excluded(url):
-    u = (url or "").lower()
-    return any(k in u for k in EXCLUDE_KEYWORDS)
 
 HEADERS = {
     "User-Agent": (
@@ -45,163 +51,159 @@ HEADERS = {
     ),
     "Accept": "application/json, text/html, */*",
     "Accept-Language": "it-IT,it;q=0.9",
-    "Referer": "https://www.rainews.it/tgr/sicilia/notiziari",
+    "Referer": PAGE_URL,
 }
 
 
+# ---------------------------------------------------------------- date/titoli
+
+def format_title(dt):
+    return f"{dt.day} {MESI[dt.month - 1]} {dt.year} - ore {dt:%H:%M}"
+
+
 def data_italiana():
-    tz_it = timezone(timedelta(hours=2))
-    now = datetime.now(tz_it)
-    mesi = [
-        "gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno",
-        "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre",
-    ]
-    return f"{now.day} {mesi[now.month - 1]} {now.year}"
+    now = datetime.now(TZ_IT)
+    return f"{now.day} {MESI[now.month - 1]} {now.year}"
 
 
-def fix_title(raw):
-    data = data_italiana()
-    match = re.search(r'(\d{1,2}:\d{2})', raw or "")
-    if match:
-        orario = match.group(1)
-        return f"{data} - ore {orario}"
-    return data
-
-
-def extract_title(soup):
-    for sel in ["h1", "h2.title", ".article-title", "h2", "title"]:
-        el = soup.select_one(sel)
-        if el:
-            t = el.get_text(separator=" ").strip()
-            if t:
-                return fix_title(t)
-    return data_italiana()
-
-
-def get_latest_vod():
-    try:
-        r = requests.get(API_URL, headers=HEADERS, timeout=20)
-        if r.status_code == 200:
-            data = r.json()
-            items = data if isinstance(data, list) else data.get("items", data.get("data", []))
-            for item in items or []:
-                raw_title = item.get("title", "")
-                title = fix_title(raw_title)
-                video_url = (
-                    item.get("videoUrl")
-                    or item.get("url")
-                    or item.get("streamUrl")
-                    or item.get("mediaUrl")
-                )
-                if not video_url:
-                    continue
-                if is_excluded(video_url):
-                    print(f"  ⏭️  Saltato (rubrica): {video_url[:80]}")
-                    continue
-                stream = resolve_stream(video_url)
-                if is_excluded(stream):
-                    print(f"  ⏭️  Saltato (rubrica): {stream[:80]}")
-                    continue
-                print(f"  📺 Trovato via JSON: {title}")
-                return stream, title
-    except Exception as e:
-        print(f"  ℹ️  JSON endpoint non disponibile: {e}")
-
-    print("  🔄 Provo scraping HTML...")
-    try:
-        page_url = "https://www.rainews.it/tgr/sicilia/notiziari"
-        r = requests.get(page_url, headers=HEADERS, timeout=20)
-        r.raise_for_status()
-        soup = BeautifulSoup(r.text, "html.parser")
-
-        for tag in soup.find_all(attrs={"data-mediapolicontenturl": True}):
-            url = tag["data-mediapolicontenturl"]
-            if is_excluded(url):
-                continue
-            raw_title = tag.get("data-title", "")
-            title = fix_title(raw_title)
-            stream = resolve_stream(url)
-            if is_excluded(stream):
-                continue
-            print(f"  📺 Trovato via HTML attr: {title}")
-            return stream, title
-
-        for script in soup.find_all("script"):
-            text = script.string or ""
-            if "m3u8" in text or "relinker" in text or "mediapolis" in text:
-                match = re.search(r'https://mediapolis[^\s"\']+', text)
-                if match:
-                    url = match.group(0).rstrip("\\,;")
-                    if is_excluded(url):
-                        continue
-                    print("  📺 Trovato via script embedded")
-                    return resolve_stream(url), extract_title(soup)
-                match = re.search(r'https://[^\s"\']+\.m3u8[^\s"\']*', text)
-                if match:
-                    url = match.group(0).rstrip("\\,;")
-                    if is_excluded(url):
-                        continue
-                    print("  ✅ m3u8 trovato direttamente")
-                    return url, extract_title(soup)
-
-        article_link = soup.select_one("a[href*='/tgr/sicilia/articoli']")
-        if article_link:
-            article_url = "https://www.rainews.it" + article_link["href"]
-            print(f"  🔄 Seguo link articolo: {article_url}")
-            return get_stream_from_article(article_url)
-
-    except Exception as e:
-        print(f"  ⚠️  Errore scraping HTML: {e}")
-
-    return None, None
-
-
-def get_stream_from_article(url):
-    try:
-        headers = HEADERS.copy()
-        headers["Referer"] = "https://www.rainews.it/tgr/sicilia/notiziari"
-        r = requests.get(url, headers=headers, timeout=20)
-        r.raise_for_status()
-        soup = BeautifulSoup(r.text, "html.parser")
-        title = extract_title(soup)
-        text = r.text
-
-        match = re.search(r'https://[^\s"\']+\.m3u8[^\s"\']*', text)
-        if match and not is_excluded(match.group(0)):
-            return match.group(0).rstrip("\\,;"), title
-
-        match = re.search(r'https://mediapolis[^\s"\']+', text)
-        if match and not is_excluded(match.group(0)):
-            return resolve_stream(match.group(0).rstrip("\\,;")), title
-
-        for tag in soup.find_all(attrs={"data-mediapolicontenturl": True}):
-            if is_excluded(tag["data-mediapolicontenturl"]):
-                continue
-            return resolve_stream(tag["data-mediapolicontenturl"]), title
-
-    except Exception as e:
-        print(f"  ⚠️  Errore articolo: {e}")
-
-    return None, None
-
-
-def resolve_stream(url):
-    if not url:
+def parse_desc(desc):
+    """'..._1930_20261129.mp4' -> datetime(2026, 11, 29, 19, 30, ora italiana)."""
+    m = re.search(r"_(\d{2})(\d{2})_(\d{4})(\d{2})(\d{2})(?:\D|$)", desc or "")
+    if not m:
         return None
+    h, mi, y, mo, d = map(int, m.groups())
+    try:
+        return datetime(y, mo, d, h, mi, tzinfo=TZ_IT)
+    except ValueError:
+        return None
+
+
+def title_to_dt(title):
+    """Rilegge un titolo già in playlist ('29 novembre 2026 - ore 19:30')."""
+    m = re.match(r"\s*(\d{1,2}) ([a-zà]+) (\d{4})(?: - ore (\d{1,2}):(\d{2}))?", title or "")
+    if not m or m.group(2) not in MESI:
+        return None
+    d, mese, y, h, mi = m.groups()
+    try:
+        return datetime(int(y), MESI.index(mese) + 1, int(d),
+                        int(h or 0), int(mi or 0), tzinfo=TZ_IT)
+    except ValueError:
+        return None
+
+
+def is_excluded(url):
+    u = (url or "").lower()
+    return any(k in u for k in EXCLUDE_KEYWORDS)
+
+
+# ------------------------------------------------------------ ricerca puntate
+
+def clean_url(url):
+    url = html.unescape(url).replace("\\u0026", "&").replace("\\/", "/")
+    return url.rstrip("\\,;)")
+
+
+def extract_urls(text, soup=None):
+    found = []
+    if soup is not None:
+        for tag in soup.find_all(attrs={"data-mediapolicontenturl": True}):
+            found.append(clean_url(tag["data-mediapolicontenturl"]))
+    for m in re.finditer(r'https?://mediapolis[^\s"\'<>]+', text):
+        found.append(clean_url(m.group(0)))
+    for m in re.finditer(r'https?://[^\s"\'<>]+\.m3u8[^\s"\'<>]*', text):
+        found.append(clean_url(m.group(0)))
+    return found
+
+
+def collect_candidates():
+    """Raccoglie gli URL dei video presenti nella pagina notiziari."""
+    urls = []
+    try:
+        r = requests.get(PAGE_URL, headers=HEADERS, timeout=20)
+        r.raise_for_status()
+        soup = BeautifulSoup(r.text, "html.parser")
+        urls += extract_urls(r.text, soup)
+
+        if not urls:
+            print("  🔄 Nessun video nella pagina, provo i link agli articoli...")
+            links = []
+            for a in soup.select("a[href*='/tgr/sicilia/']"):
+                href = a.get("href", "")
+                if "/articoli" in href or "/video" in href:
+                    links.append(href if href.startswith("http")
+                                 else "https://www.rainews.it" + href)
+            for link in list(dict.fromkeys(links))[:5]:
+                try:
+                    ra = requests.get(link, headers=HEADERS, timeout=20)
+                    ra.raise_for_status()
+                    urls += extract_urls(ra.text, BeautifulSoup(ra.text, "html.parser"))
+                except Exception as e:
+                    print(f"  ⚠️  Errore articolo {link}: {e}")
+    except Exception as e:
+        print(f"  ⚠️  Errore lettura pagina: {e}")
+
+    unique = [u for u in dict.fromkeys(urls) if not is_excluded(u)]
+    return unique[:MAX_CANDIDATES]
+
+
+def get_media_info(url):
+    """Restituisce (stream_url, description). description può essere None."""
+    if "relinkerservlet" in url.lower():
+        jurl = (re.sub(r"output=\d+", "output=62", url)
+                if "output=" in url else url + "&output=62")
+        try:
+            r = requests.get(jurl, headers=HEADERS, timeout=15)
+            r.raise_for_status()
+            data = r.json()
+            video = data.get("video")
+            stream = video[0] if isinstance(video, list) and video else video
+            if stream:
+                return stream, data.get("description")
+        except Exception as e:
+            print(f"  ⚠️  JSON relinker non disponibile ({e}), provo risoluzione classica")
+
     if ".m3u8" in url:
-        return url
+        return url, None
+
     try:
         r = requests.get(url, headers=HEADERS, allow_redirects=True, timeout=15)
         if ".m3u8" in r.url:
-            print(f"  ✅ Stream risolto: {r.url[:80]}...")
-            return r.url
-        match = re.search(r'https://[^\s"\']+\.m3u8[^\s"\']*', r.text)
-        if match:
-            return match.group(0)
+            return r.url, None
+        m = re.search(r'https://[^\s"\']+\.m3u8[^\s"\']*', r.text)
+        if m:
+            return m.group(0), None
     except Exception as e:
         print(f"  ⚠️  Errore resolving stream: {e}")
-    return url
+    return None, None
 
+
+def get_latest_vods():
+    """Lista di (datetime|None, stream_url, titolo), più recenti per prime."""
+    results = []
+    for url in collect_candidates():
+        stream, desc = get_media_info(url)
+        if not stream or is_excluded(stream):
+            continue
+
+        if desc is not None and INCLUDE_DESC not in desc.lower():
+            print(f"  ⏭️  Saltato (non TGR Sicilia): {desc}")
+            continue
+
+        dt = parse_desc(desc)
+        if dt:
+            title = format_title(dt)
+        else:
+            print(f"  ⚠️  Data non ricavabile (description={desc!r}), uso la data di oggi")
+            title = data_italiana()
+        print(f"  📺 Trovato: {title}")
+        results.append((dt, stream, title))
+
+    far_past = datetime(1970, 1, 1, tzinfo=TZ_IT)
+    results.sort(key=lambda x: x[0] or far_past, reverse=True)
+    return results
+
+
+# ------------------------------------------------------------------- playlist
 
 def parse_entries(content):
     entries = []
@@ -221,68 +223,64 @@ def parse_entries(content):
     return entries
 
 
-def append_to_playlist(stream_url, title):
+def update_playlist(vods):
     try:
         with open(PLAYLIST_FILE, "r", encoding="utf-8") as f:
             content = f.read()
     except FileNotFoundError:
         content = ""
 
-    entries = parse_entries(content)
-
-    # Elimina dalla playlist qualsiasi voce del Worker ("Ultima Puntata")
-    other_entries = []
-    for extinf, url in entries:
+    entries = []
+    for extinf, url in parse_entries(content):
         if url.strip() == WORKER_URL:
             continue
         if is_excluded(url):
             print(f"  🗑️  Rimossa rubrica dalla playlist: {extinf[-40:]}")
             continue
-        other_entries.append((extinf, url))
+        entries.append((extinf, url))
 
-    # Controllo duplicati: confronta la parte base dell'URL
-    base_url = stream_url.split("?")[0]
-    for _, existing_url in other_entries:
-        if existing_url.split("?")[0] == base_url:
-            print("  ℹ️  Stream già presente nella playlist, nessuna nuova puntata da aggiungere.")
-            vod_entries = other_entries
-            break
-    else:
-        new_entry = (
-            f'#EXTINF:-1 tvg-logo="{LOGO}",{title}',
-            stream_url,
-        )
-        vod_entries = [new_entry] + other_entries
-        print(f"  ✅ Aggiunta nuova puntata in cima: {title}")
+    existing = {u.split("?")[0] for _, u in entries}
+    added = 0
+    for _, stream, title in vods:
+        base = stream.split("?")[0]
+        if base in existing:
+            continue
+        existing.add(base)
+        entries.append((f'#EXTINF:-1 tvg-logo="{LOGO}",{title}', stream))
+        added += 1
+        print(f"  ✅ Aggiunta nuova puntata: {title}")
+    if not added:
+        print("  ℹ️  Nessuna nuova puntata da aggiungere.")
 
-    if len(vod_entries) > MAX_VOD:
-        rimossi = len(vod_entries) - MAX_VOD
-        vod_entries = vod_entries[:MAX_VOD]
-        print(f"  🗑️  Rimossi {rimossi} VOD più vecchi (limite {MAX_VOD}).")
+    # Ordina per data/ora della puntata, più recente in alto (ordinamento stabile:
+    # le voci con titolo non interpretabile restano in fondo, nell'ordine attuale)
+    far_past = datetime(1970, 1, 1, tzinfo=TZ_IT)
+    entries.sort(
+        key=lambda e: title_to_dt(e[0].split(",", 1)[-1]) or far_past,
+        reverse=True,
+    )
+
+    if len(entries) > MAX_VOD:
+        print(f"  🗑️  Rimossi {len(entries) - MAX_VOD} VOD più vecchi (limite {MAX_VOD}).")
+        entries = entries[:MAX_VOD]
 
     lines = ["#EXTM3U"]
-    for extinf, url in vod_entries:
+    for extinf, url in entries:
         lines.append(extinf)
         lines.append(url)
-
     with open(PLAYLIST_FILE, "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
 
-    print(f"  ✅ Playlist aggiornata: {len(vod_entries)}/{MAX_VOD} VOD.")
+    print(f"  ✅ Playlist aggiornata: {len(entries)}/{MAX_VOD} VOD.")
 
 
 def main():
     print("🔍 Cerco VOD TGR Sicilia...")
-    stream_url, title = get_latest_vod()
-
-    if not stream_url:
-        print("  ❌ Nessun stream trovato, esco.")
+    vods = get_latest_vods()
+    if not vods:
+        print("  ❌ Nessuna puntata trovata, esco.")
         sys.exit(1)
-
-    if not title:
-        title = data_italiana()
-
-    append_to_playlist(stream_url, title)
+    update_playlist(vods)
 
 
 if __name__ == "__main__":
