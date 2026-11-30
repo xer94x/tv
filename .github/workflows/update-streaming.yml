@@ -51,6 +51,9 @@ jobs:
           download "https://github.com/BuddyChewChew/app-m3u-generator/raw/refs/heads/main/playlists/plutotv_it.m3u" "pluto.m3u"
           download "https://s.id/d9M3U8" "usaTV.m3u"
 
+      - name: Installa dipendenze
+        run: pip install requests beautifulsoup4
+
       - name: Aggiorna streaming.m3u
         run: python3 scripts/update_streaming.py
 
