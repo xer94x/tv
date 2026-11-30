@@ -52,6 +52,7 @@ HEADERS = {
     "Accept": "application/json, text/html, */*",
     "Accept-Language": "it-IT,it;q=0.9",
     "Referer": PAGE_URL,
+    "Origin": "https://www.rainews.it",
 }
 
 
@@ -146,27 +147,61 @@ def collect_candidates():
     return unique[:MAX_CANDIDATES]
 
 
-def get_media_info(url):
+def _debug_response(label, r):
+    body = (r.text or "")[:150].replace("\n", "\\n").replace("\r", "\\r")
+    print(
+        f"     [{label}] HTTP {r.status_code} "
+        f"ct={r.headers.get('Content-Type')} len={len(r.content)} "
+        f"url={r.url[:110]} body={body!r}"
+    )
+
+
+def get_media_info(url, debug=False):
     """Restituisce (stream_url, description). description può essere None."""
+    if debug:
+        print(f"  🔗 Candidato: {url[:160]}")
+
     if "relinkerservlet" in url.lower():
-        jurl = (re.sub(r"output=\d+", "output=62", url)
-                if "output=" in url else url + "&output=62")
+        base = re.sub(r"output=\d+&?", "", url).rstrip("&?")
+        sep = "&" if "?" in base else "?"
+
+        # 1) JSON (output=62): contiene stream e description con data/ora
         try:
-            r = requests.get(jurl, headers=HEADERS, timeout=15)
-            r.raise_for_status()
-            data = r.json()
-            video = data.get("video")
-            stream = video[0] if isinstance(video, list) and video else video
-            if stream:
-                return stream, data.get("description")
+            r = requests.get(f"{base}{sep}output=62", headers=HEADERS, timeout=15)
+            if debug:
+                _debug_response("json", r)
+            if r.text.strip():
+                data = r.json()
+                video = data.get("video")
+                stream = video[0] if isinstance(video, list) and video else video
+                if stream:
+                    return stream, data.get("description")
         except Exception as e:
-            print(f"  ⚠️  JSON relinker non disponibile ({e}), provo risoluzione classica")
+            if debug:
+                print(f"     [json] errore: {e}")
+
+        # 2) Redirect classico verso l'm3u8 (senza description)
+        try:
+            r = requests.get(base, headers=HEADERS, allow_redirects=True, timeout=15)
+            if debug:
+                _debug_response("redirect", r)
+            if ".m3u8" in r.url:
+                return r.url, None
+            m = re.search(r'https://[^\s"\']+\.m3u8[^\s"\']*', r.text)
+            if m:
+                return m.group(0), None
+        except Exception as e:
+            if debug:
+                print(f"     [redirect] errore: {e}")
+        return None, None
 
     if ".m3u8" in url:
         return url, None
 
     try:
         r = requests.get(url, headers=HEADERS, allow_redirects=True, timeout=15)
+        if debug:
+            _debug_response("generico", r)
         if ".m3u8" in r.url:
             return r.url, None
         m = re.search(r'https://[^\s"\']+\.m3u8[^\s"\']*', r.text)
@@ -180,8 +215,8 @@ def get_media_info(url):
 def get_latest_vods():
     """Lista di (datetime|None, stream_url, titolo), più recenti per prime."""
     results = []
-    for url in collect_candidates():
-        stream, desc = get_media_info(url)
+    for i, url in enumerate(collect_candidates()):
+        stream, desc = get_media_info(url, debug=(i < 3))
         if not stream or is_excluded(stream):
             continue
 
@@ -285,4 +320,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
