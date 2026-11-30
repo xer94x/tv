@@ -100,6 +100,9 @@ def is_excluded(url):
 # ------------------------------------------------------------ ricerca puntate
 
 def clean_url(url):
+    # Taglia al primo delimitatore: l'URL può essere dentro un JSON incorporato
+    # nella pagina, dove le virgolette appaiono come &quot;, \u0022, \" o %22
+    url = re.split(r"&quot;|&#34;|&#x22;|\\u0022|\\\"|%22|\"|'|<|\s", url)[0]
     url = html.unescape(url).replace("\\u0026", "&").replace("\\/", "/")
     return url.rstrip("\\,;)")
 
@@ -317,6 +320,9 @@ def main():
         sys.exit(1)
     update_playlist(vods)
 
+
+if __name__ == "__main__":
+    main()
 
 if __name__ == "__main__":
     main()
