@@ -121,41 +121,15 @@ def extract_urls(text, soup=None):
 
 
 def collect_candidates():
-    """Raccoglie gli URL dei video presenti nella pagina notiziari."""
+    """Raccoglie gli URL dei video presenti nell'archivio TGR Sicilia."""
     urls = []
-    # Archivio TGR (solo edizioni 14:00/19:30) per primo, poi la pagina notiziari
-    for src in (ARCHIVE_URL,):
-        try:
-            ra = requests.get(src, headers=HEADERS, timeout=20)
-            ra.raise_for_status()
-            found = extract_urls(ra.text, BeautifulSoup(ra.text, "html.parser"))
-            print(f"  📚 Archivio: {len(found)} URL trovati")
-            urls += found
-        except Exception as e:
-            print(f"  ⚠️  Errore archivio: {e}")
     try:
-        r = requests.get(PAGE_URL, headers=HEADERS, timeout=20)
+        r = requests.get(ARCHIVE_URL, headers=HEADERS, timeout=20)
         r.raise_for_status()
-        soup = BeautifulSoup(r.text, "html.parser")
-        urls += extract_urls(r.text, soup)
-
-        if not urls:
-            print("  🔄 Nessun video nella pagina, provo i link agli articoli...")
-            links = []
-            for a in soup.select("a[href*='/tgr/sicilia/']"):
-                href = a.get("href", "")
-                if "/articoli" in href or "/video" in href:
-                    links.append(href if href.startswith("http")
-                                 else "https://www.rainews.it" + href)
-            for link in list(dict.fromkeys(links))[:5]:
-                try:
-                    ra = requests.get(link, headers=HEADERS, timeout=20)
-                    ra.raise_for_status()
-                    urls += extract_urls(ra.text, BeautifulSoup(ra.text, "html.parser"))
-                except Exception as e:
-                    print(f"  ⚠️  Errore articolo {link}: {e}")
+        urls = extract_urls(r.text, BeautifulSoup(r.text, "html.parser"))
+        print(f"  📚 Archivio: {len(urls)} URL trovati")
     except Exception as e:
-        print(f"  ⚠️  Errore lettura pagina: {e}")
+        print(f"  ⚠️  Errore lettura archivio: {e}")
 
     unique = [u for u in dict.fromkeys(urls) if not is_excluded(u)]
     return unique[:MAX_CANDIDATES]
