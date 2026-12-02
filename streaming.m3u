@@ -693,6 +693,10 @@ https://5f22d76e220e1.streamlock.net/zerounotvmusic/zerounotvmusic/playlist.m3u8
 https://5f22d76e220e1.streamlock.net/01news/01news/playlist.m3u8
 
 # TGR SICILIA
+#EXTINF:-1 tvg-logo="https://i.ibb.co/rRjXmMZQ/images.jpg" group-title="TGR Sicilia",1 dicembre 2026 - ore 19:30
+https://vod8-rai-it.akamaized.net/podcastcdn/TG_regionali/TG_Sicilia/30982466.mp4/playlist.m3u8?auth=daEb.cMcTbvd5dNabbBbrdbdudpaka4dNbo-bRd1uP-c0-ClzwwFo&aifp=V001
+#EXTINF:-1 tvg-logo="https://i.ibb.co/rRjXmMZQ/images.jpg" group-title="TGR Sicilia",1 dicembre 2026 - ore 14:00
+https://vod8-rai-it.akamaized.net/podcastcdn/TG_regionali/TG_Sicilia/30979383.mp4/playlist.m3u8?auth=daEdtaabDdYc0c_aVc1b6dkaPaKaecza5cn-bRd1uQ-c0-JjrvAHn&aifp=V001
 #EXTINF:-1 tvg-logo="https://i.ibb.co/rRjXmMZQ/images.jpg" group-title="TGR Sicilia",30 novembre 2026 - ore 19:30
 https://vod8-rai-it.akamaized.net/podcastcdn/TG_regionali/TG_Sicilia/30973597.mp4/playlist.m3u8?auth=daEcxb1ccd1b_agb_brcOcRbVdId1bRbfbd-bRdLdg-c0-DkuwtHq&aifp=V001
 #EXTINF:-1 tvg-logo="https://i.ibb.co/rRjXmMZQ/images.jpg" group-title="TGR Sicilia",30 novembre 2026 - ore 14:00
@@ -789,10 +793,6 @@ https://vod8-rai-it.akamaized.net/podcastcdn/TG_regionali/TG_Sicilia/30786315.mp
 https://vod8-rai-it.akamaized.net/podcastcdn/TG_regionali/TG_Sicilia/30790191.mp4/playlist.m3u8?auth=daEcic7bjc4dXcJamc6aiaCdqb7ajdNc_bd-bQ8h_r-c0-IlAvAGt&aifp=V001
 #EXTINF:-1 tvg-logo="https://i.ibb.co/rRjXmMZQ/images.jpg" group-title="TGR Sicilia",7 novembre 2026 - ore 14:00
 https://vod8-rai-it.akamaized.net/podcastcdn/TG_regionali/TG_Sicilia/30784240.mp4/playlist.m3u8?auth=daEblazarcdb4dAcAcPcdcrdfcHdadib1a4-bQ7YNT-c0-BjwuyGq&aifp=V001
-#EXTINF:-1 tvg-logo="https://i.ibb.co/rRjXmMZQ/images.jpg" group-title="TGR Sicilia",6 novembre 2026 - ore 19:30
-https://vod8-rai-it.akamaized.net/podcastcdn/TG_regionali/TG_Sicilia/30780417.mp4/playlist.m3u8?auth=daEcKbrcRcsancibacbc0cTdEabaMcgc6b5-bQ7JMJ-c0-GkywuGv&aifp=V001
-#EXTINF:-1 tvg-logo="https://i.ibb.co/rRjXmMZQ/images.jpg" group-title="TGR Sicilia",6 novembre 2026 - ore 19:30
-https://vod8-rai-it.akamaized.net/podcastcdn/TG_regionali/TG_Sicilia/30770560.mp4/playlist.m3u8?auth=daEd8bFctaOavahbobgaeaya5crc_cydBbW-bQ7tbo-c0-AkswAEn&aifp=V001
 # USATV
 #EXTINF:-1 tvg-chno="1" tvg-id="WABC-DT.us_locals1" tvg-name="ABC" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10003_dark_360w_270h.png" group-title="usaTV",ABC
 https://cache0.wonvt.st/live/178232v17z1k5v1nckt35/master.m3u8
