@@ -296,7 +296,6 @@ def source_from_indexes(tid: str, source_indexes: dict):
             return candidate, source_indexes[candidate][tid]
     return None, None
 
-
 def main():
     base = Path(__file__).resolve().parent.parent
     streaming_path = base / 'streaming.m3u'
@@ -345,6 +344,46 @@ def main():
 
     matched_by_source = defaultdict(int)
     existing_in_managed_blocks = defaultdict(int)
+
+    def update_existing_channel(ch):
+        nonlocal updated_count
+        tid = ch['tvg_id']
+        src, src_ch = source_from_indexes(tid, source_indexes)
+        if ch.get('block') in NORMALIZED_BLOCKS:
+            existing_in_managed_blocks[ch.get('block')] += 1
+        if src:
+            matched_by_source[src] += 1
+        group_norm = normalize_group(ch.get('group', ''), 'Nuovi')
+
+        if ch['block'] in NORMALIZED_BLOCKS:
+            effective_group = group_norm
+        else:
+            effective_group = ch.get('group', '')
+
+        if src == 'pluto' and src_ch:
+            new_extinf = rebuild_group(ch['extinf'], effective_group) if ch['block'] in NORMALIZED_BLOCKS else ch['extinf']
+            new_url = src_ch['url']
+            if RE_JMP2UK.search(src_ch.get('url', '')):
+                new_extinf = apply_samsung_logo_rule(new_extinf, src_ch)
+        elif src_ch:
+            new_extinf = update_extinf(
+                ch['extinf'], src_ch,
+                normalized_group=effective_group if ch['block'] in NORMALIZED_BLOCKS else None,
+                keep_logo=False,
+                source_name=src
+            )
+            new_url = src_ch['url']
+        else:
+            new_extinf = rebuild_group(ch['extinf'], effective_group) if ch['block'] in NORMALIZED_BLOCKS else ch['extinf']
+            new_url = ch['url']
+
+        if new_extinf != ch['extinf'] or new_url != ch['url']:
+            updated_count += 1
+        out = dict(ch)
+        out['extinf'] = new_extinf
+        out['url'] = new_url
+        out['group_norm'] = group_norm
+        return out
 
     for block_name in list(normalized_blocks):
         normalized_blocks[block_name] = []
