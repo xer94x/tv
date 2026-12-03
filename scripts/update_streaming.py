@@ -337,7 +337,6 @@ def main():
 
     for block_name, block_lines in blocks:
         if block_name in MANAGED_SORT_BLOCKS:
-            # I blocchi gestiti vengono sempre ricostruiti da zero: il vecchio contenuto viene ignorato
             continue
         else:
             passthrough_blocks[block_name] = block_lines
@@ -346,46 +345,6 @@ def main():
 
     matched_by_source = defaultdict(int)
     existing_in_managed_blocks = defaultdict(int)
-
-    def update_existing_channel(ch):
-        nonlocal updated_count
-        tid = ch['tvg_id']
-        src, src_ch = source_from_indexes(tid, source_indexes)
-        if ch.get('block') in NORMALIZED_BLOCKS:
-            existing_in_managed_blocks[ch.get('block')] += 1
-        if src:
-            matched_by_source[src] += 1
-        group_norm = normalize_group(ch.get('group', ''), 'Nuovi')
-
-        if ch['block'] in NORMALIZED_BLOCKS:
-            effective_group = group_norm
-        else:
-            effective_group = ch.get('group', '')
-
-        if src == 'pluto' and src_ch:
-            new_extinf = rebuild_group(ch['extinf'], effective_group) if ch['block'] in NORMALIZED_BLOCKS else ch['extinf']
-            new_url = src_ch['url']
-            if RE_JMP2UK.search(src_ch.get('url', '')):
-                new_extinf = apply_samsung_logo_rule(new_extinf, src_ch)
-        elif src_ch:
-            new_extinf = update_extinf(
-                ch['extinf'], src_ch,
-                normalized_group=effective_group if ch['block'] in NORMALIZED_BLOCKS else None,
-                keep_logo=False,
-                source_name=src
-            )
-            new_url = src_ch['url']
-        else:
-            new_extinf = rebuild_group(ch['extinf'], effective_group) if ch['block'] in NORMALIZED_BLOCKS else ch['extinf']
-            new_url = ch['url']
-
-        if new_extinf != ch['extinf'] or new_url != ch['url']:
-            updated_count += 1
-        out = dict(ch)
-        out['extinf'] = new_extinf
-        out['url'] = new_url
-        out['group_norm'] = group_norm
-        return out
 
     for block_name in list(normalized_blocks):
         normalized_blocks[block_name] = []
@@ -411,27 +370,22 @@ def main():
     updated_count = sum(len(normalized_blocks[b]) for b in NORMALIZED_BLOCKS)
 
     # ── Blocchi ricostruiti da sorgente ──────────────────────────────────────
-    # SVIZZERA: tutti i canali di netplus.m3u, group-title forzato a "Svizzera"
     svizzera_channels = []
     for ch in source_channels.get('netplus', []):
         new_extinf = set_attr(ch['extinf'], RE_GROUP, 'group-title', 'Svizzera')
         svizzera_channels.append((new_extinf, ch['url']))
 
-    # USATV: canali di usaTV.m3u con group-title originale == "TV", rinominato "usaTV"
     usatv_channels = []
     for ch in source_channels.get('usatv', []):
         if ch.get('group', '').strip() == 'TV':
             new_extinf = set_attr(ch['extinf'], RE_GROUP, 'group-title', 'usaTV')
             usatv_channels.append((new_extinf, ch['url']))
 
-    # LIVE EVENTS: canali di usaTV.m3u con group-title originale == "Live Events" (invariato)
-    # Si usano raw_lines per preservare le righe #EXTVLCOPT presenti nella sorgente
     liveevents_channels = []
     for ch in source_channels.get('usatv', []):
         if ch.get('group', '').strip() == 'Live Events':
             liveevents_channels.append(ch['raw_lines'])
 
-    # TGR SICILIA: tutti i VOD di tgr_sicilia.m3u, group-title forzato a "TGR Sicilia"
     tgr_sicilia_channels = []
     for ch in source_channels.get('tgr_sicilia', []):
         new_extinf = set_attr(ch['extinf'], RE_GROUP, 'group-title', 'TGR Sicilia')
@@ -451,7 +405,6 @@ def main():
         if block_name in source_rebuilt:
             out_lines.append(f'# {block_name}')
             if block_name == 'LIVE EVENTS':
-                # raw_lines contiene EXTINF + #EXTVLCOPT + URL nell'ordine corretto
                 for raw_lines in source_rebuilt[block_name]:
                     out_lines.extend(raw_lines)
             else:
@@ -468,26 +421,19 @@ def main():
         elif block_name in passthrough_blocks:
             out_lines.extend(passthrough_blocks[block_name])
 
-    streaming_path.write_text('\n'.join(out_lines) + '\n', encoding='utf-8')
+    new_content = '\n'.join(out_lines) + '\n'
+    old_content = streaming_path.read_text(encoding='utf-8', errors='replace') if streaming_path.exists() else ''
 
-    print('\nâ”€â”€ Riepilogo â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€')
+    if new_content == old_content:
+        print('Nessuna modifica reale nei dati: streaming.m3u non viene sovrascritto.')
+    else:
+        streaming_path.write_text(new_content, encoding='utf-8')
+        print('streaming.m3u aggiornato con successo.')
+
+    print('\n── Riepilogo ────────────────────────────────')
     print(f'Canali aggiornati: {updated_count}')
     print(f'Nuovi canali aggiunti: {len(new_channels)}')
-    print('Match canali esistenti per fonte: ' + ', '.join(f'{k}={matched_by_source[k]}' for k in ('samsung','pluto','rakuten','wedotv','roku')))
     print(f'Totale canali con tvg-id presenti: {len(present_ids)}')
-    by_block = defaultdict(int)
-    for ch in new_channels:
-        by_block[ch['block']] += 1
-    for block_name in BLOCK_ORDER:
-        if block_name in MANAGED_SORT_BLOCKS:
-            print(f'{block_name}: {len(normalized_blocks[block_name])} canali, nuovi {by_block[block_name]}')
-    print(f'SVIZZERA: {len(svizzera_channels)} canali')
-    print(f'USATV: {len(usatv_channels)} canali')
-    print(f'LIVE EVENTS: {len(liveevents_channels)} canali')
-    print(f'TGR SICILIA: {len(tgr_sicilia_channels)} VOD')
-
-    if updated_count == 0 and len(new_channels) == 0:
-        print('Nessuna modifica rilevata: o i canali sono giÃ  allineati, oppure i tvg-id dei blocchi gestiti non trovano corrispondenza nelle playlist sorgenti, oppure le playlist sorgenti non sono presenti/in root.')
 
 if __name__ == '__main__':
     main()
