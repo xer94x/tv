@@ -57,7 +57,7 @@ jobs:
       - name: Aggiorna streaming.m3u
         run: python3 scripts/update_streaming.py
 
-      - name: Commit e push
+      - name: Commit e push solo se ci sono modifiche reali
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -65,8 +65,8 @@ jobs:
           git add freetv.m3u samsung.m3u webtv.m3u netplus.mpd netplus.m3u roku_all.m3u pluto.m3u usaTV.m3u streaming.m3u
 
           if git diff --cached --quiet; then
-            echo "Nessuna modifica, skip commit."
+            echo "ℹ️ Nessuna modifica nei file di streaming, skip commit."
           else
-            git commit -m "chore: update streaming e playlist $(date -u '+%Y-%m-%d %H:%M UTC')"
+            git commit -m "chore: update streaming e playlist"
             git push
           fi
