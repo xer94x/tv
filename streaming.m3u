@@ -693,6 +693,8 @@ https://5f22d76e220e1.streamlock.net/zerounotvmusic/zerounotvmusic/playlist.m3u8
 https://5f22d76e220e1.streamlock.net/01news/01news/playlist.m3u8
 
 # TGR SICILIA
+#EXTINF:-1 tvg-logo="https://i.ibb.co/rRjXmMZQ/images.jpg" group-title="TGR Sicilia",8 dicembre 2026 - ore 19:30
+https://vod8-rai-it.akamaized.net/podcastcdn/TG_regionali/TG_Sicilia/31038411.mp4/playlist.m3u8?auth=daEcRaebebYaBcSb7ambIbnalaHciddaocT-bRgl.B-c0-DjvvvFn&aifp=V001
 #EXTINF:-1 tvg-logo="https://i.ibb.co/rRjXmMZQ/images.jpg" group-title="TGR Sicilia",8 dicembre 2026 - ore 14:00
 https://vod8-rai-it.akamaized.net/podcastcdn/TG_regionali/TG_Sicilia/31035699.mp4/playlist.m3u8?auth=daEaybaambFchcPa7dBbqd3b_dTdGdndNdw-bRgdHK-c0-EkrutFo&aifp=V001
 #EXTINF:-1 tvg-logo="https://i.ibb.co/rRjXmMZQ/images.jpg" group-title="TGR Sicilia",7 dicembre 2026 - ore 19:30
@@ -791,8 +793,6 @@ https://vod8-rai-it.akamaized.net/podcastcdn/TG_regionali/TG_Sicilia/30843868.mp
 https://vod8-rai-it.akamaized.net/podcastcdn/TG_regionali/TG_Sicilia/30847974.mp4/playlist.m3u8?auth=daEcUdOb5cLardiaYdlaLcUabaHbndZbpdF-bQ.Cds-c0-GmrvyGu&aifp=V001
 #EXTINF:-1 tvg-logo="https://i.ibb.co/rRjXmMZQ/images.jpg" group-title="TGR Sicilia",14 novembre 2026 - ore 14:00
 https://vod8-rai-it.akamaized.net/podcastcdn/TG_regionali/TG_Sicilia/30841601.mp4/playlist.m3u8?auth=daEc0d7ddabcma.cFbOcIcldSdud5dYbicf-bQ.gDR-c0-CmAxuEo&aifp=V001
-#EXTINF:-1 tvg-logo="https://i.ibb.co/rRjXmMZQ/images.jpg" group-title="TGR Sicilia",13 novembre 2026 - ore 19:30
-https://vod8-rai-it.akamaized.net/podcastcdn/TG_regionali/TG_Sicilia/30837062.mp4/playlist.m3u8?auth=daEcYazabaZdqbnalaBbtczdldbaGbUd9ch-bQ931e-c0-AjwusEo&aifp=V001
 # USATV
 #EXTINF:-1 tvg-chno="1" tvg-id="WABC-DT.us_locals1" tvg-name="ABC" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10003_dark_360w_270h.png" group-title="usaTV",ABC
 https://cache0.wonvt.st/live/178232v17z1k5v1nckt35/master.m3u8
