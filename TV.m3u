@@ -360,16 +360,7 @@ https://64b16f23efbee.streamlock.net/rete8sport/rete8sport/playlist.m3u8
 #EXTINF:-1 tvg-chno="171" tvg-logo="https://pbs.twimg.com/profile_images/1798451958686121984/BJCNb36p_400x400.jpg",TR Sport
 https://livetr.teleromagna.it/mia/live/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="172" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3SVSLCwenNeVlg2-VPPKSUHTa8LhcMoBB7A&s",Plus+ Tv Motori
-https://6zklxkbbdw9b-hls-live.mariatvcdn.it/msmotor/2f759512164fc6fe4acbed6a5648993a.sdp/playlist.m3u8
-
-#EXTINF:-1 tvg-chno="173" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlOZEp1JDImH4i0DSp3cfyZAmgPBPQ2EM_DQ&s",Plus+ Tv Sport
-https://jr7yvkmwda4v-hls-live.mariatvcdn.it/liveu/9aa7fdc4068e56587206b298b423cb82.sdp/chunks.m3u8
-
-#EXTINF:-1 tvg-chno="174" tvg-logo="https://yt3.googleusercontent.com/GpK1sl4BdthyEuRYzREI3vBkVuiG0AyPpR4oZxymIEZVaXRSdk3qy8weehjN6XIciLJpkbX8oQ=s900-c-k-c0x00ffffff-no-rj",Motori Tv
-https://5f22d76e220e1.streamlock.net/servizio01/servizio01/playlist.m3u8
-
-#EXTINF:-1 tvg-chno="175" tvg-id="EQUtv" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpHyqoggapx3Ck9b_N1KfmovckBmjpnMmCbQ&s",EQU TV
+#EXTINF:-1 tvg-chno="172" tvg-id="EQUtv" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpHyqoggapx3Ck9b_N1KfmovckBmjpnMmCbQ&s",EQU TV
 https://livestream-epiqa.akamaized.net/hls/live/2039453/EQUTV/master1024.m3u8
 
 # SKY SPORT
@@ -473,64 +464,64 @@ http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=883850&e
 #EXTINF:-1 tvg-chno="230" tvg-id="Dazn 23" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT - ZONA DAZN 2.png",DAZN DIRETTA GOL SERIE B
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=883847&extension=ts
 
-#EXTINF:-1 tvg-chno="231" tvg-id="DAZN Italia" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%201.png",DAZN WEB 1
+#EXTINF:-1 tvg-chno="231" tvg-id="Dazn 21" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%201.png",DAZN WEB 1
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158802&extension=ts
 
-#EXTINF:-1 tvg-chno="232" tvg-id="DAZN Italia" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%202.png",DAZN WEB 2
+#EXTINF:-1 tvg-chno="232" tvg-id="Dazn 21" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%202.png",DAZN WEB 2
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158803&extension=ts
 
-#EXTINF:-1 tvg-chno="233" tvg-id="DAZN Italia" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%203.png",DAZN WEB 3
+#EXTINF:-1 tvg-chno="233" tvg-id="Dazn 21" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%203.png",DAZN WEB 3
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158804&extension=ts
 
-#EXTINF:-1 tvg-chno="234" tvg-id="DAZN Italia" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%204.png",DAZN WEB 4
+#EXTINF:-1 tvg-chno="234" tvg-id="Dazn 21" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%204.png",DAZN WEB 4
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158805&extension=ts
 
-#EXTINF:-1 tvg-chno="235" tvg-id="DAZN Italia" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%205.png",DAZN WEB 5
+#EXTINF:-1 tvg-chno="235" tvg-id="Dazn 21" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%205.png",DAZN WEB 5
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158806&extension=ts
 
-#EXTINF:-1 tvg-chno="236" tvg-id="DAZN Italia" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%206.png",DAZN WEB 6
+#EXTINF:-1 tvg-chno="236" tvg-id="Dazn 21" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%206.png",DAZN WEB 6
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158807&extension=ts
 
-#EXTINF:-1 tvg-chno="237" tvg-id="DAZN Italia" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%207.png",DAZN WEB 7
+#EXTINF:-1 tvg-chno="237" tvg-id="Dazn 21" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%207.png",DAZN WEB 7
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158808&extension=ts
 
-#EXTINF:-1 tvg-chno="238" tvg-id="DAZN Italia" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%208.png",DAZN WEB 8
+#EXTINF:-1 tvg-chno="238" tvg-id="Dazn 21" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%208.png",DAZN WEB 8
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158809&extension=ts
 
-#EXTINF:-1 tvg-chno="239" tvg-id="DAZN Italia" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%209.png",DAZN WEB 9
+#EXTINF:-1 tvg-chno="239" tvg-id="Dazn 21" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%209.png",DAZN WEB 9
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158810&extension=ts
 
-#EXTINF:-1 tvg-chno="240" tvg-id="DAZN Italia" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%2010.png",DAZN WEB 10
+#EXTINF:-1 tvg-chno="240" tvg-id="Dazn 21" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%2010.png",DAZN WEB 10
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158811&extension=ts
 
-#EXTINF:-1 tvg-chno="241" tvg-id="DAZN Italia" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%2011.png",DAZN WEB 11
+#EXTINF:-1 tvg-chno="241" tvg-id="Dazn 21" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%2011.png",DAZN WEB 11
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158812&extension=ts
 
-#EXTINF:-1 tvg-chno="242" tvg-id="DAZN Italia" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%2012.png",DAZN WEB 12
+#EXTINF:-1 tvg-chno="242" tvg-id="Dazn 21" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%2012.png",DAZN WEB 12
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158813&extension=ts
 
-#EXTINF:-1 tvg-chno="243" tvg-id="DAZN Italia" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%2013.png",DAZN WEB 13
+#EXTINF:-1 tvg-chno="243" tvg-id="Dazn 21" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%2013.png",DAZN WEB 13
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158814&extension=ts
 
-#EXTINF:-1 tvg-chno="244" tvg-id="DAZN Italia" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%2014.png",DAZN WEB 14
+#EXTINF:-1 tvg-chno="244" tvg-id="Dazn 21" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%2014.png",DAZN WEB 14
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158815&extension=ts
 
-#EXTINF:-1 tvg-chno="245" tvg-id="DAZN Italia" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%2015.png",DAZN WEB 15
+#EXTINF:-1 tvg-chno="245" tvg-id="Dazn 21" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%2015.png",DAZN WEB 15
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158816&extension=ts
 
-#EXTINF:-1 tvg-chno="246" tvg-id="DAZN Italia" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%2016.png",DAZN WEB 16
+#EXTINF:-1 tvg-chno="246" tvg-id="Dazn 21" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%2016.png",DAZN WEB 16
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158817&extension=ts
 
-#EXTINF:-1 tvg-chno="247" tvg-id="DAZN Italia" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%2017.png",DAZN WEB 17
+#EXTINF:-1 tvg-chno="247" tvg-id="Dazn 21" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%2017.png",DAZN WEB 17
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158818&extension=ts
 
-#EXTINF:-1 tvg-chno="248" tvg-id="DAZN Italia" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%2018.png",DAZN WEB 18
+#EXTINF:-1 tvg-chno="248" tvg-id="Dazn 21" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%2018.png",DAZN WEB 18
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158819&extension=ts
 
-#EXTINF:-1 tvg-chno="249" tvg-id="DAZN Italia" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%2019.png",DAZN WEB 19
+#EXTINF:-1 tvg-chno="249" tvg-id="Dazn 21" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%2019.png",DAZN WEB 19
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158820&extension=ts
 
-#EXTINF:-1 tvg-chno="250" tvg-id="DAZN Italia" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%2020.png",DAZN WEB 20
+#EXTINF:-1 tvg-chno="250" tvg-id="Dazn 21" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT%20-%20DAZN%2020.png",DAZN WEB 20
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158821&extension=ts
 
 #EXTINF:-1 tvg-chno="251" tvg-id="Sky Sport 251" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT - Sky Sport 251.png",SKY CALCIO 251
