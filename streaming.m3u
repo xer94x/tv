@@ -693,6 +693,8 @@ https://5f22d76e220e1.streamlock.net/zerounotvmusic/zerounotvmusic/playlist.m3u8
 https://5f22d76e220e1.streamlock.net/01news/01news/playlist.m3u8
 
 # TGR SICILIA
+#EXTINF:-1 tvg-logo="https://i.ibb.co/rRjXmMZQ/images.jpg" group-title="TGR Sicilia",9 dicembre 2026 - ore 14:00
+https://vod8-rai-it.akamaized.net/podcastcdn/TG_regionali/TG_Sicilia/31043678.mp4/playlist.m3u8?auth=daEaua6c8cZcnc3bbb.bFczdTdBdEbqbVaT-bRgxt2-c0-AjzwrGo&aifp=V001
 #EXTINF:-1 tvg-logo="https://i.ibb.co/rRjXmMZQ/images.jpg" group-title="TGR Sicilia",8 dicembre 2026 - ore 19:30
 https://vod8-rai-it.akamaized.net/podcastcdn/TG_regionali/TG_Sicilia/31038411.mp4/playlist.m3u8?auth=daEcRaebebYaBcSb7ambIbnalaHciddaocT-bRgl.B-c0-DjvvvFn&aifp=V001
 #EXTINF:-1 tvg-logo="https://i.ibb.co/rRjXmMZQ/images.jpg" group-title="TGR Sicilia",8 dicembre 2026 - ore 14:00
@@ -791,8 +793,6 @@ https://vod8-rai-it.akamaized.net/podcastcdn/TG_regionali/TG_Sicilia/30849889.mp
 https://vod8-rai-it.akamaized.net/podcastcdn/TG_regionali/TG_Sicilia/30843868.mp4/playlist.m3u8?auth=daEdcdxdUd0aMdedJcIbTd2cQalbSdparaD-bQ.ovd-c0-CmuxxHp&aifp=V001
 #EXTINF:-1 tvg-logo="https://i.ibb.co/rRjXmMZQ/images.jpg" group-title="TGR Sicilia",15 novembre 2026 - ore 14:00
 https://vod8-rai-it.akamaized.net/podcastcdn/TG_regionali/TG_Sicilia/30847974.mp4/playlist.m3u8?auth=daEcUdOb5cLardiaYdlaLcUabaHbndZbpdF-bQ.Cds-c0-GmrvyGu&aifp=V001
-#EXTINF:-1 tvg-logo="https://i.ibb.co/rRjXmMZQ/images.jpg" group-title="TGR Sicilia",14 novembre 2026 - ore 14:00
-https://vod8-rai-it.akamaized.net/podcastcdn/TG_regionali/TG_Sicilia/30841601.mp4/playlist.m3u8?auth=daEc0d7ddabcma.cFbOcIcldSdud5dYbicf-bQ.gDR-c0-CmAxuEo&aifp=V001
 # USATV
 #EXTINF:-1 tvg-chno="1" tvg-id="WABC-DT.us_locals1" tvg-name="ABC" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10003_dark_360w_270h.png" group-title="usaTV",ABC
 https://cache0.wonvt.st/live/178232v17z1k5v1nckt35/master.m3u8
@@ -2113,9 +2113,9 @@ https://viamotionhsi.netplus.ch/live/eds/atv/browser-HLS8/atv.m3u8
 https://viamotionhsi.netplus.ch/live/eds/onehd/browser-HLS8/onehd.m3u8
 #EXTINF:-1 tvg-id="startv.ch" tvg-logo="https://picserve.netplus.ch/channels/startv.png" tvg-country="CH" tvg-language="German" group-title="Svizzera",STAR TV D HD
 https://viamotionhsi.netplus.ch/live/eds/startv/browser-HLS8/startv.m3u8
-#EXTINF:-1 tvg-id="RSILa1.ch" tvg-logo="https://picserve.netplus.ch/channels/rsila1.png" tvg-country="CH" tvg-language="Italian" group-title="Svizzera",RSI La 1 HD
+#EXTINF:-1 tvg-id="RSILa1.ch" tvg-logo="https://picserve.netplus.ch/channels/rsila1hd.png" tvg-country="CH" tvg-language="Italian" group-title="Svizzera",RSI La 1 HD
 https://viamotionhsi.netplus.ch/live/eds/rsila1hd/browser-HLS8/rsila1hd.m3u8
-#EXTINF:-1 tvg-id="RSILa2.ch" tvg-logo="https://picserve.netplus.ch/channels/rsila2.png" tvg-country="CH" tvg-language="Italian" group-title="Svizzera",RSI La 2 HD
+#EXTINF:-1 tvg-id="RSILa2.ch" tvg-logo="https://picserve.netplus.ch/channels/rsila2hd.png" tvg-country="CH" tvg-language="Italian" group-title="Svizzera",RSI La 2 HD
 https://viamotionhsi.netplus.ch/live/eds/rsila2hd/browser-HLS8/rsila2hd.m3u8
 #EXTINF:-1 tvg-id="Rai1.it" tvg-logo="https://picserve.netplus.ch/channels/rai1.png" tvg-country="IT" tvg-language="Italian" group-title="Svizzera",Rai 1 HD
 https://viamotionhsi.netplus.ch/live/eds/rai1/browser-HLS8/rai1.m3u8
@@ -2298,8 +2298,6 @@ https://jmp2.uk/stvp-IT3200005F4
 https://rakuten.xer94x.workers.dev/inazuma-eleven-go/index.m3u8?lang=ITA
 #EXTINF:-1 tvg-id="IT800001SW" tvg-name="Inuyasha" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/abbb140b-1814-4682-a81a-ef6128bb1383.jpeg" tvg-chno="140" group-title="Animazione",Inuyasha
 https://rakuten.xer94x.workers.dev/inuyasha/index.m3u8?lang=ITA
-#EXTINF:-1 channel-id="IT2200011IA" tvg-id="IT2200011IA" tvg-chno="4806" tvg-name="Masha e Orso" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/Masha%20e%20Orso.png" group-title="Animazione",Masha e Orso
-https://jmp2.uk/stvp-IT2200011IA
 #EXTINF:-1 channel-id="686cfe983ffa5e0c91cdb5df" tvg-id="686cfe983ffa5e0c91cdb5df" tvg-chno="755" tvg-name="Mattel Junior" tvg-logo="https://images.pluto.tv/channels/686cfe983ffa5e0c91cdb5df/colorLogoPNG_1765897494203.png" group-title="Animazione",Mattel Junior
 https://jmp2.uk/plu-686cfe983ffa5e0c91cdb5df.m3u8
 #EXTINF:-1 channel-id="6a4399d27d65ad4fa68a8806" tvg-id="6a4399d27d65ad4fa68a8806" tvg-chno="725" tvg-name="Mr. Bean" tvg-logo="https://images.pluto.tv/channels/6a4399d27d65ad4fa68a8806/colorLogoPNG_1784646205585.png" group-title="Animazione",Mr. Bean
@@ -2462,6 +2460,8 @@ https://rakuten.xer94x.workers.dev/weather-spy-new/index.m3u8?lang=ENG
 https://rakuten.xer94x.workers.dev/wedo-big-stories-ita/index.m3u8?lang=ITA
 #EXTINF:-1 channel-id="ITBC35000016T" tvg-id="ITBC35000016T" tvg-chno="4411" tvg-name="wedotv Big Stories" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/wedotv%20Big%20Stories.png" group-title="Documentari",wedotv Big Stories
 https://jmp2.uk/stvp-ITBC35000016T
+#EXTINF:-1 channel-id="IT4100004W7" tvg-id="IT4100004W7" tvg-chno="4493" tvg-name="Wild Italia" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/Wild%20Italia.png" group-title="Documentari",Wild Italia
+https://jmp2.uk/stvp-IT4100004W7
 #EXTINF:-1 channel-id="ITBA3300046KE" tvg-id="ITBA3300046KE" tvg-chno="4489" tvg-name="WildEarth" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/WildEarth.png" group-title="Documentari",WildEarth
 https://jmp2.uk/stvp-ITBA3300046KE
 #EXTINF:-1 channel-id="IT2600010E0" tvg-id="IT2600010E0" tvg-chno="4852" tvg-name="100% Natale - Rakuten TV" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/100%25%20Natale%20-%20Rakuten%20TV.png" group-title="Film",100% Natale - Rakuten TV
@@ -2754,6 +2754,8 @@ https://jmp2.uk/stvp-IT1900005OP
 https://jmp2.uk/stvp-ITBA1500001R6
 #EXTINF:-1 tvg-id="ITBA1500001R6" tvg-name="Deluxe Lounge HD" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/864f2b27-4702-4308-850c-f7a1c73d4298.jpeg" tvg-chno="539" group-title="Musica",Deluxe Lounge HD
 https://rakuten.xer94x.workers.dev/deluxe-lounge-hd/index.m3u8?lang=ZXX
+#EXTINF:-1 channel-id="IT700008NG" tvg-id="IT700008NG" tvg-chno="4747" tvg-name="ELEVN" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/ELEVN.png" group-title="Musica",ELEVN
+https://jmp2.uk/stvp-IT700008NG
 #EXTINF:-1 channel-id="IT2200001FW" tvg-id="IT2200001FW" tvg-chno="4769" tvg-name="Fireplace Vibes" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/Fireplace%20Vibes.png" group-title="Musica",Fireplace Vibes
 https://jmp2.uk/stvp-IT2200001FW
 #EXTINF:-1 channel-id="ITBC11000108G" tvg-id="ITBC11000108G" tvg-chno="4748" tvg-name="Hip Hop TV" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/Hip%20Hop%20TV.png" group-title="Musica",Hip Hop TV
@@ -2784,8 +2786,6 @@ https://jmp2.uk/stvp-IT2600011K1
 https://jmp2.uk/stvp-IT18000058K
 #EXTINF:-1 channel-id="ITBC1100011RK" tvg-id="ITBC1100011RK" tvg-chno="4746" tvg-name="Rock TV" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/Rock%20TV.png" group-title="Musica",Rock TV
 https://jmp2.uk/stvp-ITBC1100011RK
-#EXTINF:-1 channel-id="IT700008NG" tvg-id="IT700008NG" tvg-chno="4747" tvg-name="Rolling Stones Takeover" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/Rolling%20Stones%20Takeover.png" group-title="Musica",Rolling Stones Takeover
-https://jmp2.uk/stvp-IT700008NG
 #EXTINF:-1 channel-id="IT3000012PW" tvg-id="IT3000012PW" tvg-chno="4710" tvg-name="RTL 102.5 BEST" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/RTL%20102.5%20BEST.png" group-title="Musica",RTL 102.5 BEST
 https://jmp2.uk/stvp-IT3000012PW
 #EXTINF:-1 channel-id="IT30000132N" tvg-id="IT30000132N" tvg-chno="4714" tvg-name="RTL 102.5 Caliente" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/RTL%20102.5%20Caliente.png" group-title="Musica",RTL 102.5 Caliente
@@ -2992,8 +2992,6 @@ https://jmp2.uk/plu-63eb57d6c111bc0008fe2658.m3u8
 https://rakuten.xer94x.workers.dev/crime-rakuten-tv/index.m3u8?lang=ITA
 #EXTINF:-1 channel-id="6245d3792792150007e20634" tvg-id="6245d3792792150007e20634" tvg-chno="125" tvg-name="Settimo Cielo" tvg-logo="https://images.pluto.tv/channels/6245d3792792150007e20634/colorLogoPNG.png" group-title="Serie TV",Settimo Cielo
 https://jmp2.uk/plu-6245d3792792150007e20634.m3u8
-#EXTINF:-1 channel-id="IT4600001JQ" tvg-id="IT4600001JQ" tvg-chno="4258" tvg-name="Soap Latino" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/Soap%20Latino.png" group-title="Serie TV",Soap Latino
-https://jmp2.uk/stvp-IT4600001JQ
 #EXTINF:-1 tvg-id="IT4600001JQ" tvg-name="Soap Latino" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/15930f31-2830-4840-827b-ba41f5e0f82b.jpeg" tvg-chno="118" group-title="Serie TV",Soap Latino
 https://rakuten.xer94x.workers.dev/soap-latino-it/index.m3u8?lang=ITA
 #EXTINF:-1 channel-id="IT3600007QQ" tvg-id="IT3600007QQ" tvg-chno="4266" tvg-name="Soap Turco" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/Soap%20Turco.png" group-title="Serie TV",Soap Turco
@@ -3012,6 +3010,8 @@ https://rakuten.xer94x.workers.dev/sony-one-comedy-tv-ita/index.m3u8?lang=ITA
 https://rakuten.xer94x.workers.dev/alarm-for-cobra-rakuten-tv/index.m3u8?lang=ITA
 #EXTINF:-1 channel-id="65cb73d33ba51e00084cabad" tvg-id="65cb73d33ba51e00084cabad" tvg-chno="355" tvg-name="Star Trek: Voyager" tvg-logo="https://images.pluto.tv/channels/65cb73d33ba51e00084cabad/colorLogoPNG.png" group-title="Serie TV",Star Trek: Voyager
 https://jmp2.uk/plu-65cb73d33ba51e00084cabad.m3u8
+#EXTINF:-1 channel-id="IT4600001JQ" tvg-id="IT4600001JQ" tvg-chno="4994" tvg-name="Storie" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/Storie.png" group-title="Serie TV",Storie
+https://jmp2.uk/stvp-IT4600001JQ
 #EXTINF:-1 channel-id="67b482d52f8d3da5924857c6" tvg-id="67b482d52f8d3da5924857c6" tvg-chno="100" tvg-name="Streghe" tvg-logo="https://images.pluto.tv/channels/67b482d52f8d3da5924857c6/colorLogoPNG.png" group-title="Serie TV",Streghe
 https://jmp2.uk/plu-67b482d52f8d3da5924857c6.m3u8
 #EXTINF:-1 channel-id="62e8d5369e48940007fc1dc1" tvg-id="62e8d5369e48940007fc1dc1" tvg-chno="340" tvg-name="The Asylum" tvg-logo="https://images.pluto.tv/channels/62e8d5369e48940007fc1dc1/colorLogoPNG.png" group-title="Serie TV",The Asylum
@@ -3066,12 +3066,16 @@ https://jmp2.uk/plu-691c5bef3a369d8f40192e71.m3u8
 https://rakuten.xer94x.workers.dev/inter-24-7-ita/index.m3u8?lang=ITA
 #EXTINF:-1 channel-id="IT600001L6" tvg-id="IT600001L6" tvg-chno="4619" tvg-name="Italian Fishing TV" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/Italian%20Fishing%20TV.png" group-title="Sport",Italian Fishing TV
 https://jmp2.uk/stvp-IT600001L6
+#EXTINF:-1 channel-id="IT3900005MJ" tvg-id="IT3900005MJ" tvg-chno="4642" tvg-name="Juventus Play" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/Juventus%20Play.png" group-title="Sport",Juventus Play
+https://jmp2.uk/stvp-IT3900005MJ
 #EXTINF:-1 tvg-id="juventus-play" tvg-name="Juventus Play" tvg-logo="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/0a5304d3-8cac-40a1-9807-5e86d97717d0.jpeg" tvg-chno="334" group-title="Sport",Juventus Play
 https://rakuten.xer94x.workers.dev/juventus-play/index.m3u8?lang=ITA
 #EXTINF:-1 channel-id="IT4000089R" tvg-id="IT4000089R" tvg-chno="4611" tvg-name="LBA Classics" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/LBA%20Classics.png" group-title="Sport",LBA Classics
 https://jmp2.uk/stvp-IT4000089R
 #EXTINF:-1 tvg-id="man-city-24-7" tvg-name="Man City 24/7" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/c5d1f735-c11e-4272-a1b4-9f9ae0f81496.jpeg" tvg-chno="330" group-title="Sport",Man City 24/7
 https://rakuten.xer94x.workers.dev/man-city-24-7/index.m3u8?lang=ENG
+#EXTINF:-1 channel-id="IT1700003KT" tvg-id="IT1700003KT" tvg-chno="4640" tvg-name="Manchester City" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/Manchester%20City.png" group-title="Sport",Manchester City
+https://jmp2.uk/stvp-IT1700003KT
 #EXTINF:-1 channel-id="671655b2daad7f00085d202d" tvg-id="671655b2daad7f00085d202d" tvg-chno="585" tvg-name="MODUS Super Series Darts" tvg-logo="https://images.pluto.tv/channels/671655b2daad7f00085d202d/colorLogoPNG_1732093506297.png" group-title="Sport",MODUS Super Series Darts
 https://jmp2.uk/plu-671655b2daad7f00085d202d.m3u8
 #EXTINF:-1 channel-id="IT3000282Q" tvg-id="IT3000282Q" tvg-chno="4660" tvg-name="Motor1" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/Motor1.png" group-title="Sport",Motor1
@@ -3538,6 +3542,8 @@ https://jmp2.uk/rok-46eb1feb60da2bc45bee66f313b564de.m3u8
 https://jmp2.uk/rok-5cbb91d07dbd5b92ae3ef3e37be7f2ce.m3u8
 #EXTINF:-1 channel-id="8db0f9f4abf6542ba95f97a545f98513" tvg-id="8db0f9f4abf6542ba95f97a545f98513" tvg-chno="111" tvg-name="CBC News" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8db0f9f4abf6542ba95f97a545f98513/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1731443569102_CBC-News-hosts_infohud-centered.png" group-title="News",CBC News
 https://jmp2.uk/rok-8db0f9f4abf6542ba95f97a545f98513.m3u8
+#EXTINF:-1 channel-id="307cbde3d30957828ff68b3b979d6958" tvg-id="307cbde3d30957828ff68b3b979d6958" tvg-chno="9094" tvg-name="Channel 3 Eyewitness News" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/307cbde3d30957828ff68b3b979d6958/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1746558269828_WFSB_EPG_Hud_LogoWFSB_HUD_logo_260x147_Centered.png" group-title="News",Channel 3 Eyewitness News
+https://jmp2.uk/rok-307cbde3d30957828ff68b3b979d6958.m3u8
 #EXTINF:-1 channel-id="d0d9af56b7735c318b66afe21089d028" tvg-id="d0d9af56b7735c318b66afe21089d028" tvg-chno="9055" tvg-name="Cleveland 19 News Plus" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/d0d9af56b7735c318b66afe21089d028/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1684345937107_WOIO_EPG%2526Hud_LogoWOIO_HUD_logo_260x147.png" group-title="News",Cleveland 19 News Plus
 https://jmp2.uk/rok-d0d9af56b7735c318b66afe21089d028.m3u8
 #EXTINF:-1 channel-id="0af429c36c6b517e8df2025e809b3964" tvg-id="0af429c36c6b517e8df2025e809b3964" tvg-chno="5000" tvg-name="Estrella News" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/0af429c36c6b517e8df2025e809b3964/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1652921499084_RoKu_260x147_Estrella_NEWS.png" group-title="News",Estrella News
@@ -3578,6 +3584,8 @@ https://jmp2.uk/rok-ceb64d994c7756c2a8f09ace94c3e43f.m3u8
 https://jmp2.uk/rok-bf7ee95e6a905222a1d24174120cc106.m3u8
 #EXTINF:-1 channel-id="a1e38b83ae2a56f09f4d2ee8ed206b35" tvg-id="a1e38b83ae2a56f09f4d2ee8ed206b35" tvg-chno="116" tvg-name="Weathernation" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/a1e38b83ae2a56f09f4d2ee8ed206b35/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1670264331925_WN_Roku_EPG_centered.png" group-title="News",Weathernation
 https://jmp2.uk/rok-a1e38b83ae2a56f09f4d2ee8ed206b35.m3u8
+#EXTINF:-1 channel-id="d53b1fb8c41f574387cde82d084515ea" tvg-id="d53b1fb8c41f574387cde82d084515ea" tvg-chno="9076" tvg-name="WSMV 4 News" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/d53b1fb8c41f574387cde82d084515ea/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1703177208613_WSMV_EPG%2526Hud_LogoWSMV_HUD_logo_260x147_.png" group-title="News",WSMV 4 News
+https://jmp2.uk/rok-d53b1fb8c41f574387cde82d084515ea.m3u8
 #EXTINF:-1 channel-id="aefe55d5eb7e49a25b2c17513be6f1e1" tvg-id="aefe55d5eb7e49a25b2c17513be6f1e1" tvg-chno="1220" tvg-name="Bowling TV" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/aefe55d5eb7e49a25b2c17513be6f1e1/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1787162238358_bowling_tv_logo_hud.png" group-title="Nuovi",Bowling TV
 https://jmp2.uk/rok-aefe55d5eb7e49a25b2c17513be6f1e1.m3u8
 #EXTINF:-1 channel-id="7172d686bbbc0f65bca3ecb0b8661e28" tvg-id="7172d686bbbc0f65bca3ecb0b8661e28" tvg-chno="1730" tvg-name="Lionsgate Holiday Collection" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/7172d686bbbc0f65bca3ecb0b8661e28/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1794004364187_LionsgateHolidayCollection_HUD_Logo_260x147.png" group-title="Nuovi",Lionsgate Holiday Collection
@@ -3724,8 +3732,6 @@ https://jmp2.uk/rok-85d65e049faebe10370660d3e1cab548.m3u8
 https://jmp2.uk/rok-db95a237643ea0eea113c6c024515df2.m3u8
 #EXTINF:-1 channel-id="a77b94bceefad7df653d27acc05ae420" tvg-id="a77b94bceefad7df653d27acc05ae420" tvg-chno="5054" tvg-name="TVOAI Channel" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/a77b94bceefad7df653d27acc05ae420/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1738699180944_hud_logo-2.png" group-title="Serie TV",TVOAI Channel
 https://jmp2.uk/rok-a77b94bceefad7df653d27acc05ae420.m3u8
-#EXTINF:-1 channel-id="11a0e337ea9b53d4b7a9517e219d7f5b" tvg-id="11a0e337ea9b53d4b7a9517e219d7f5b" tvg-chno="3910" tvg-name="Unspeakable" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/11a0e337ea9b53d4b7a9517e219d7f5b/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1704849191652_TRC_xumoTile_FilmRiseUnspeakable_HUD_logo_260x147.png" group-title="Serie TV",Unspeakable
-https://jmp2.uk/rok-11a0e337ea9b53d4b7a9517e219d7f5b.m3u8
 #EXTINF:-1 channel-id="cdfd1ee39343a406984976d2687e894d" tvg-id="cdfd1ee39343a406984976d2687e894d" tvg-chno="5058" tvg-name="Vas O No Vas USA" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/cdfd1ee39343a406984976d2687e894d/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1765921837825_DealOrNoDealUSA-LATAM_HUD_logo_260x147.png" group-title="Serie TV",Vas O No Vas USA
 https://jmp2.uk/rok-cdfd1ee39343a406984976d2687e894d.m3u8
 #EXTINF:-1 channel-id="cc04d77fd589a818cd036c850b6be867" tvg-id="cc04d77fd589a818cd036c850b6be867" tvg-chno="5052" tvg-name="Venevisión Internacional" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/cc04d77fd589a818cd036c850b6be867/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1744240561744_LogoVVI260-147NoBKG.png" group-title="Serie TV",Venevisión Internacional
