@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://i.ibb.co/rRjXmMZQ/images.jpg",11 dicembre 2026 - ore 19:30
+https://vod8-rai-it.akamaized.net/podcastcdn/TG_regionali/TG_Sicilia/31063899.mp4/playlist.m3u8?auth=daEbRd2c5dIagdEdLazaGalaIbacaaTbrbD-bRhf8B-c0-DmvwyHr&aifp=V001
+#EXTINF:-1 tvg-logo="https://i.ibb.co/rRjXmMZQ/images.jpg",11 dicembre 2026 - ore 14:00
+https://vod8-rai-it.akamaized.net/podcastcdn/TG_regionali/TG_Sicilia/31060860.mp4/playlist.m3u8?auth=daEaLc_dLdndCdkaDa8cFbecvdhbjd3cCcJ-bRhf8B-c0-HluxyHq&aifp=V001
 #EXTINF:-1 tvg-logo="https://i.ibb.co/rRjXmMZQ/images.jpg",10 dicembre 2026 - ore 19:30
 https://vod8-rai-it.akamaized.net/podcastcdn/TG_regionali/TG_Sicilia/31056761.mp4/playlist.m3u8?auth=daEbgdGcscKdubQdUdfaob4aSbDd7bzdFbM-bRg.jd-c0-GmtwzGt&aifp=V001
 #EXTINF:-1 tvg-logo="https://i.ibb.co/rRjXmMZQ/images.jpg",10 dicembre 2026 - ore 14:00
@@ -95,7 +99,3 @@ https://vod8-rai-it.akamaized.net/podcastcdn/TG_regionali/TG_Sicilia/30867577.mp
 https://vod8-rai-it.akamaized.net/podcastcdn/TG_regionali/TG_Sicilia/30873011.mp4/playlist.m3u8?auth=daEa4aHavbpbmbfb0bNbfbCd.dYaPaOc8bF-bQ_CWE-c0-GjuusFs&aifp=V001
 #EXTINF:-1 tvg-logo="https://i.ibb.co/rRjXmMZQ/images.jpg",17 novembre 2026 - ore 19:30
 https://vod8-rai-it.akamaized.net/podcastcdn/TG_regionali/TG_Sicilia/30858863.mp4/playlist.m3u8?auth=daEd0aCcBdecQdsaGbDcGdBcvapcmbFb.cT-bQ.5.r-c0-CjzwyHr&aifp=V001
-#EXTINF:-1 tvg-logo="https://i.ibb.co/rRjXmMZQ/images.jpg",17 novembre 2026 - ore 14:00
-https://vod8-rai-it.akamaized.net/podcastcdn/TG_regionali/TG_Sicilia/30864588.mp4/playlist.m3u8?auth=daEdOagdic1ajaVaQb2dgcfbXbVdzbhdZdN-bQ_ihy-c0-AjxxzGq&aifp=V001
-#EXTINF:-1 tvg-logo="https://i.ibb.co/rRjXmMZQ/images.jpg",16 novembre 2026 - ore 14:00
-https://vod8-rai-it.akamaized.net/podcastcdn/TG_regionali/TG_Sicilia/30855935.mp4/playlist.m3u8?auth=daEcwagdNbmdCc0cBcZdbd_b6boa7aHdXdF-bQ.Zew-c0-CjxxAFp&aifp=V001
