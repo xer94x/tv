@@ -1,10 +1,15 @@
 name: Update TGR Sicilia Playlist
 
-# aggiornato: 2026-08-01
 on:
-  schedule:
-    - cron: '*/15 * * * *'   # ogni 15 min, 24 ore su 24
-  workflow_dispatch:
+  workflow_dispatch:          # avvio principale (cron-job.org)
+  schedule:                   # solo di riserva: GitHub può ritardare o saltare
+    - cron: '17 15 * * *'
+      timezone: 'Europe/Rome'
+    - cron: '47 20 * * *'
+      timezone: 'Europe/Rome'
+
+permissions:
+  contents: write
 
 concurrency:
   group: update-tgr-sicilia
@@ -27,13 +32,11 @@ jobs:
       - name: Installa dipendenze
         run: pip install requests beautifulsoup4
 
+      # Se lo script fallisce il run diventa rosso e il commit viene saltato
       - name: Esegui script fetch TGR Sicilia
-        id: fetch
         run: python scripts/fetch_tgr_sicilia.py
-        continue-on-error: true
 
       - name: Commit e push se ci sono modifiche
-        if: steps.fetch.outcome == 'success'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
