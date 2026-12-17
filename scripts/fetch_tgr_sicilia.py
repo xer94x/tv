@@ -15,6 +15,7 @@ import html
 import re
 import sys
 from datetime import datetime
+from urllib.parse import urlparse
 from zoneinfo import ZoneInfo
 
 import requests
@@ -96,6 +97,11 @@ def title_to_dt(title):
 def is_excluded(url):
     u = (url or "").lower()
     return any(k in u for k in EXCLUDE_KEYWORDS)
+
+
+def media_key(url):
+    """Chiave di deduplica: solo il path (ignora host vodN e token auth)."""
+    return urlparse(url).path
 
 
 # ------------------------------------------------------------ ricerca puntate
@@ -254,6 +260,7 @@ def update_playlist(vods):
         content = ""
 
     entries = []
+    seen = set()
     for extinf, url in parse_entries(content):
         if url.strip() == WORKER_URL:
             continue
@@ -264,15 +271,20 @@ def update_playlist(vods):
         if " - ore " not in extinf:
             print(f"  🗑️  Rimossa voce non verificata: {extinf[-40:]}")
             continue
+        key = media_key(url)
+        if key in seen:
+            print(f"  🗑️  Rimosso duplicato: {extinf[-40:]}")
+            continue
+        seen.add(key)
         entries.append((extinf, url))
 
-    existing = {u.split("?")[0] for _, u in entries}
+    existing = seen
     added = 0
     for _, stream, title in vods:
-        base = stream.split("?")[0]
-        if base in existing:
+        key = media_key(stream)
+        if key in existing:
             continue
-        existing.add(base)
+        existing.add(key)
         entries.append((f'#EXTINF:-1 tvg-logo="{LOGO}",{title}', stream))
         added += 1
         print(f"  ✅ Aggiunta nuova puntata: {title}")
