@@ -714,6 +714,9 @@ http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=569159&e
 
 # CALCIO 2
 
+#EXTINF:-1 tvg-chno="398" tvg-id="RSI LA1" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT - RSI LA 1.png",RSI LA1 [LINK 2]
+http://btc.mining-vegasbaby.com:80/play/live.php?mac=00:1A:79:85:C2:B0&stream=157909&extension=ts&play_token=i4Ht2tGQ5m
+
 #EXTINF:-1 tvg-chno="399" tvg-id="RSI LA2" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT - RSI LA 2.png",RSI LA2 [LINK 2]
 http://btc.mining-vegasbaby.com:80/play/live.php?mac=00:1A:79:85:C2:B0&stream=157908&extension=ts&play_token=PUxi9jYUdK
 
