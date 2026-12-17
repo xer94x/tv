@@ -750,6 +750,42 @@ http://btc.mining-vegasbaby.com:80/play/live.php?mac=00:1A:79:85:C2:B0&stream=15
 #EXTINF:-1 tvg-chno="409" tvg-id="Sky Sport Golf" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT - Sky Sport Golf.png",SKY SPORT GOLF [LINK 2]
 http://btc.mining-vegasbaby.com:80/play/live.php?mac=00:1A:79:85:C2:B0&stream=157813&extension=ts&play_token=m4JF2YM0RD
 
+#EXTINF:-1 tvg-chno="410" tvg-id="Sky Atlantic" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT - Sky Atlantic.png",SKY ATLANTIC [LINK 2]
+http://btc.mining-vegasbaby.com:80/play/live.php?mac=00:1A:79:85:C2:B0&stream=157896&extension=ts&play_token=LeZXmO398j
+
+#EXTINF:-1 tvg-chno="411" tvg-id="Sky Cinema Uno" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT - Sky Cinema Uno.png",SKY CINEMA UNO [LINK 2]
+http://btc.mining-vegasbaby.com:80/play/live.php?mac=00:1A:79:85:C2:B0&stream=157875&extension=ts&play_token=LCpnyiiQ6d
+
+#EXTINF:-1 tvg-chno="412" tvg-id="Sky Cinema Due" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT - Sky Cinema Due.png",SKY CINEMA STORIES [LINK 2]
+http://btc.mining-vegasbaby.com:80/play/live.php?mac=00:1A:79:85:C2:B0&stream=157883&extension=ts&play_token=Y5WYe1Qmai
+
+#EXTINF:-1 tvg-chno="413" tvg-id="Sky Cinema Collection" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT - Sky Cinema Collection.png",SKY CINEMA COLLECTION [LINK 2]
+http://btc.mining-vegasbaby.com:80/play/live.php?mac=00:1A:79:85:C2:B0&stream=157891&extension=ts&play_token=dGcr3xYp6E
+
+#EXTINF:-1 tvg-chno="414" tvg-id="Sky Cinema Family" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT - Sky Cinema Family.png",SKY CINEMA FAMILY [LINK 2]
+http://btc.mining-vegasbaby.com:80/play/live.php?mac=00:1A:79:85:C2:B0&stream=157881&extension=ts&play_token=5TX6N3BGCm
+
+#EXTINF:-1 tvg-chno="415" tvg-id="Sky Cinema Action" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT - Sky Cinema Action.png",SKY CINEMA ACTION [LINK 2]
+http://btc.mining-vegasbaby.com:80/play/live.php?mac=00:1A:79:85:C2:B0&stream=157893&extension=ts&play_token=hSAb38G66R
+
+#EXTINF:-1 tvg-chno="416" tvg-id="Sky Cinema Suspense" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT - Sky Cinema Suspense.png",SKY CINEMA SUSPENSE [LINK 2]
+http://btc.mining-vegasbaby.com:80/play/live.php?mac=00:1A:79:85:C2:B0&stream=157877&extension=ts&play_token=SEnPx7c5uY
+
+#EXTINF:-1 tvg-chno="417" tvg-id="Sky Cinema Romance" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT - Sky Cinema Romance.png",SKY CINEMA ROMANCE [LINK 2]
+http://btc.mining-vegasbaby.com:80/play/live.php?mac=00:1A:79:85:C2:B0&stream=157879&extension=ts&play_token=rsqHf4QUtL
+
+#EXTINF:-1 tvg-chno="418" tvg-id="Sky Cinema Drama" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT - Sky Cinema Drama.png",SKY CINEMA DRAMA [LINK 2]
+http://btc.mining-vegasbaby.com:80/play/live.php?mac=00:1A:79:85:C2:B0&stream=157887&extension=ts&play_token=jnPreRfMXk
+
+#EXTINF:-1 tvg-chno="419" tvg-id="Sky Cinema Comedy" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT - Sky Cinema Comedy.png",SKY CINEMA COMEDY [LINK 2]
+http://btc.mining-vegasbaby.com:80/play/live.php?mac=00:1A:79:85:C2:B0&stream=157889&extension=ts&play_token=xjCFSZCl3A
+
+#EXTINF:-1 tvg-chno="420" tvg-id="Sky Cinema Uno +24" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT - Sky Cinema Uno +24.png",SKY CINEMA UNO+24 [LINK 2]
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=177635&extension=ts&play_token=73daj2ygUP
+
+#EXTINF:-1 tvg-chno="421" tvg-id="Sky Cinema Due +24" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT - Sky Cinema Due +24.png",SKY CINEMA STORIES+24 [LINK 2]
+http://btc.mining-vegasbaby.com:80/play/live.php?mac=00:1A:79:85:C2:B0&stream=157884&extension=ts&play_token=gWhWOmKZQV
+
 
 # ANIMAZIONE 600
 
