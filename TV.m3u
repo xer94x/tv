@@ -729,11 +729,26 @@ http://btc.mining-vegasbaby.com:80/play/live.php?mac=00:1A:79:85:C2:B0&stream=15
 #EXTINF:-1 tvg-chno="402" tvg-id="Sky Sport Calcio" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT - Sky Sport Calcio.png",SKY SPORT CALCIO [LINK 2]
 http://btc.mining-vegasbaby.com:80/play/live.php?mac=00:1A:79:85:C2:B0&stream=157818&extension=ts&play_token=248w3LW4uy
 
+#EXTINF:-1 tvg-chno="403" tvg-id="Sky Sport Tennis" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT - Sky Sport Tennis.png",SKY SPORT TENNIS [LINK 2]
+http://btc.mining-vegasbaby.com:80/play/live.php?mac=00:1A:79:85:C2:B0&stream=157803&extension=ts&play_token=GSsmRAMPqF
+
 #EXTINF:-1 tvg-chno="404" tvg-id="Sky Sport Arena" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT - Sky Sport Arena.png",SKY SPORT ARENA [LINK 2]
 http://btc.mining-vegasbaby.com:80/play/live.php?mac=00:1A:79:85:C2:B0&stream=157821&extension=ts&play_token=1BVlEKLe8Z
 
+#EXTINF:-1 tvg-chno="405" tvg-id="Sky Sport Basket" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT - Sky Sport NBA.png",SKY SPORT NBA [LINK 2]
+http://btc.mining-vegasbaby.com:80/play/live.php?mac=00:1A:79:85:C2:B0&stream=157807&extension=ts&play_token=5xf2gNHslf
+
 #EXTINF:-1 tvg-chno="406" tvg-id="Sky Sport Max" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT - Sky Sport Max.png",SKY SPORT MAX [LINK 2]
 http://btc.mining-vegasbaby.com:80/play/live.php?mac=00:1A:79:85:C2:B0&stream=157811&extension=ts&play_token=KLbEHhgswT
+
+#EXTINF:-1 tvg-chno="407" tvg-id="Sky Sport F1" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT - Sky Sport F1.png",SKY SPORT F1 [LINK 2]
+http://btc.mining-vegasbaby.com:80/play/live.php?mac=00:1A:79:85:C2:B0&stream=157817&extension=ts&play_token=Kfy5unqFr8
+
+#EXTINF:-1 tvg-chno="408" tvg-id="Sky Sport MotoGP" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT - Sky Sport MotoGP.png",SKY SPORT MOTOGP [LINK 2]
+http://btc.mining-vegasbaby.com:80/play/live.php?mac=00:1A:79:85:C2:B0&stream=157809&extension=ts&play_token=XoyWrSevwf
+
+#EXTINF:-1 tvg-chno="409" tvg-id="Sky Sport Golf" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT - Sky Sport Golf.png",SKY SPORT GOLF [LINK 2]
+http://btc.mining-vegasbaby.com:80/play/live.php?mac=00:1A:79:85:C2:B0&stream=157813&extension=ts&play_token=m4JF2YM0RD
 
 
 # ANIMAZIONE 600
