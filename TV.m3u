@@ -712,6 +712,27 @@ http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=569192&e
 #EXTINF:-1 tvg-chno="320" tvg-id="Primafila 1" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/loghi/Paramount_Plus.png",PARAMOUNT+
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=569159&extension=ts&play_token=L0Xl56Xx2u
 
+# CALCIO 2
+
+#EXTINF:-1 tvg-chno="399" tvg-id="RSI LA2" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT - RSI LA 2.png",RSI LA2 [LINK 2]
+http://btc.mining-vegasbaby.com:80/play/live.php?mac=00:1A:79:85:C2:B0&stream=157908&extension=ts&play_token=PUxi9jYUdK
+
+#EXTINF:-1 tvg-chno="400" tvg-id="Sky Sport 24" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT - Sky Sport24.png",SKY SPORT 24 [LINK 2]
+http://btc.mining-vegasbaby.com:80/play/live.php?mac=00:1A:79:85:C2:B0&stream=157733&extension=ts&play_token=lAjaYHd8Ed
+
+#EXTINF:-1 tvg-chno="401" tvg-id="Sky Sport Uno" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT - Sky Sport Uno.png",SKY SPORT UNO [LINK 2]
+http://btc.mining-vegasbaby.com:80/play/live.php?mac=00:1A:79:85:C2:B0&stream=157801&extension=ts&play_token=HLwuLHghTM
+
+#EXTINF:-1 tvg-chno="402" tvg-id="Sky Sport Calcio" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT - Sky Sport Calcio.png",SKY SPORT CALCIO [LINK 2]
+http://btc.mining-vegasbaby.com:80/play/live.php?mac=00:1A:79:85:C2:B0&stream=157818&extension=ts&play_token=248w3LW4uy
+
+#EXTINF:-1 tvg-chno="404" tvg-id="Sky Sport Arena" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT - Sky Sport Arena.png",SKY SPORT ARENA [LINK 2]
+http://btc.mining-vegasbaby.com:80/play/live.php?mac=00:1A:79:85:C2:B0&stream=157821&extension=ts&play_token=1BVlEKLe8Z
+
+#EXTINF:-1 tvg-chno="406" tvg-id="Sky Sport Max" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT - Sky Sport Max.png",SKY SPORT MAX [LINK 2]
+http://btc.mining-vegasbaby.com:80/play/live.php?mac=00:1A:79:85:C2:B0&stream=157811&extension=ts&play_token=KLbEHhgswT
+
+
 # ANIMAZIONE 600
 
 #EXTINF:-1 tvg-chno="601" tvg-id="DeA Kids" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/icone_epg/IT - DeAKids.png",DEA KIDS
