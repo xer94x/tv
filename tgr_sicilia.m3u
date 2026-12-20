@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://i.ibb.co/rRjXmMZQ/images.jpg",20 dicembre 2026 - ore 14:00
+https://vod8-rai-it.akamaized.net/podcastcdn/TG_regionali/TG_Sicilia/31132373.mp4/playlist.m3u8?auth=daEbyaqaObwc9axbvaJcccvaNalaxaPc8al-bRj9IT-c0-EjxurFp&aifp=V001
 #EXTINF:-1 tvg-logo="https://i.ibb.co/rRjXmMZQ/images.jpg",19 dicembre 2026 - ore 19:30
 https://vod8-rai-it.akamaized.net/podcastcdn/TG_regionali/TG_Sicilia/31127995.mp4/playlist.m3u8?auth=daEawbNb5d5d8dDaVa8akb7c0bJbRducnaQ-bRjTF8-c0-CkAvyHu&aifp=V001
 #EXTINF:-1 tvg-logo="https://i.ibb.co/rRjXmMZQ/images.jpg",19 dicembre 2026 - ore 14:00
