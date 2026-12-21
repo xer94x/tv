@@ -596,13 +596,13 @@ http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158756&
 #EXTINF:-1 tvg-chno="282" tvg-id="BRESCIA.SerieB" tvg-name="BRESCIA" tvg-logo="https://iptv-epg.org/logos/Italy/BRESCIA.SerieB.png",DAZN BRESCIA
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158758&extension=ts
 
-#EXTINF:-1 tvg-chno="283" tvg-id="CARRARESE.SerieB" tvg-name="CARRARESE" tvg-logo="https://iptv-epg.org/logos/Italy/CARRARESE.SerieB.png",DAZN CARRARESE
+#EXTINF:-1 tvg-chno="283" tvg-id="CARRARESE.SerieB" tvg-name="CARRARESE" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/SERIEA%20-%20CARRARESE.png",DAZN CARRARESE
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158760&extension=ts
 
-#EXTINF:-1 tvg-chno="284" tvg-id="CATANZARO.SerieB" tvg-name="CATANZARO" tvg-logo="https://iptv-epg.org/logos/Italy/CATANZARO.SerieB.png",DAZN CATANZARO
+#EXTINF:-1 tvg-chno="284" tvg-id="CATANZARO.SerieB" tvg-name="CATANZARO" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/SERIEA%20-%20CATANZARO.png",DAZN CATANZARO
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158762&extension=ts
 
-#EXTINF:-1 tvg-chno="285" tvg-id="CESENA.SerieB" tvg-name="CESENA" tvg-logo="https://iptv-epg.org/logos/Italy/CESENA.SerieB.png",DAZN CESENA
+#EXTINF:-1 tvg-chno="285" tvg-id="CESENA.SerieB" tvg-name="CESENA" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/SERIEA%20-%20CESENA.png",DAZN CESENA
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158764&extension=ts
 
 #EXTINF:-1 tvg-chno="286" tvg-id="CITTADELLA.SerieB" tvg-name="CITTADELLA" tvg-logo="https://iptv-epg.org/logos/Italy/CITTADELLA.SerieB.png",DAZN CITTADELLA
@@ -611,25 +611,25 @@ http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158766&
 #EXTINF:-1 tvg-chno="287" tvg-id="COSENZA.SerieB" tvg-name="COSENZA" tvg-logo="https://iptv-epg.org/logos/Italy/COSENZA.SerieB.png",DAZN COSENZA
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158768&extension=ts
 
-#EXTINF:-1 tvg-chno="288" tvg-id="EMPOLI.SerieB" tvg-name="EMPOLI" tvg-logo="https://iptv-epg.org/logos/Italy/EMPOLI.SerieB.png",DAZN EMPOLI
+#EXTINF:-1 tvg-chno="288" tvg-id="EMPOLI.SerieB" tvg-name="EMPOLI" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/SERIEA%20-%20EMPOLI.png",DAZN EMPOLI
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158711&extension=ts
 
-#EXTINF:-1 tvg-chno="289" tvg-id="FROSINONE.SerieB" tvg-name="FROSINONE" tvg-logo="https://iptv-epg.org/logos/Italy/FROSINONE.SerieB.png",DAZN FROSINONE
+#EXTINF:-1 tvg-chno="289" tvg-id="FROSINONE.SerieB" tvg-name="FROSINONE" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/SERIEA%20-%20FROSINONE.png",DAZN FROSINONE
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158772&extension=ts
 
-#EXTINF:-1 tvg-chno="290" tvg-id="JUVESTABIA.SerieB" tvg-name="JUVE STABIA" tvg-logo="https://iptv-epg.org/logos/Italy/JUVESTABIA.SerieB.png",DAZN JUVE STABIA
+#EXTINF:-1 tvg-chno="290" tvg-id="JUVESTABIA.SerieB" tvg-name="JUVE STABIA" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/SERIEA%20-%20JUVE_STABIA.png",DAZN JUVE STABIA
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158795&extension=ts
 
-#EXTINF:-1 tvg-chno="291" tvg-id="MANTOVA.SerieB" tvg-name="MANTOVA" tvg-logo="https://iptv-epg.org/logos/Italy/MANTOVA.SerieB.png",DAZN MANTOVA
+#EXTINF:-1 tvg-chno="291" tvg-id="MANTOVA.SerieB" tvg-name="MANTOVA" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/SERIEA%20-%20MANTOVA.png",DAZN MANTOVA
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158775&extension=ts
 
-#EXTINF:-1 tvg-chno="292" tvg-id="MODENA.SerieB" tvg-name="MODENA" tvg-logo="https://iptv-epg.org/logos/Italy/MODENA.SerieB.png",DAZN MODENA
+#EXTINF:-1 tvg-chno="292" tvg-id="MODENA.SerieB" tvg-name="MODENA" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/SERIEA%20-%20MODENA.png",DAZN MODENA
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158777&extension=ts
 
-#EXTINF:-1 tvg-chno="293" tvg-id="MONZA.SerieB" tvg-name="983 MONZA" tvg-logo="https://iptv-epg.org/logos/Italy/MONZA.SerieB.png",DAZN MONZA
+#EXTINF:-1 tvg-chno="293" tvg-id="MONZA.SerieB" tvg-name="983 MONZA" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/SERIEA%20-%20MONZA.png",DAZN MONZA
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158713&extension=ts
 
-#EXTINF:-1 tvg-chno="294" tvg-id="PALERMO.SerieB" tvg-name="PALERMO" tvg-logo="https://iptv-epg.org/logos/Italy/PALERMO.SerieB.png",DAZN PALERMO
+#EXTINF:-1 tvg-chno="294" tvg-id="PALERMO.SerieB" tvg-name="PALERMO" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/SERIEA%20-%20PALERMO.png",DAZN PALERMO
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158779&extension=ts
 
 #EXTINF:-1 tvg-chno="295" tvg-id="REGGIANA.SerieB" tvg-name="REGGIANA" tvg-logo="https://iptv-epg.org/logos/Italy/REGGIANA.SerieB.png",DAZN REGGIANA
@@ -638,17 +638,18 @@ http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158783&
 #EXTINF:-1 tvg-chno="296" tvg-id="SALERNITANA.SerieB" tvg-name="SALERNITANA" tvg-logo="https://iptv-epg.org/logos/Italy/SALERNITANA.SerieB.png",DAZN SALERNITANA
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158785&extension=ts
 
-#EXTINF:-1 tvg-chno="297" tvg-id="SAMPDORIA.SerieB" tvg-name="SAMPDORIA" tvg-logo="https://iptv-epg.org/logos/Italy/SAMPDORIA.SerieB.png",DAZN SAMPDORIA
+#EXTINF:-1 tvg-chno="297" tvg-id="SAMPDORIA.SerieB" tvg-name="SAMPDORIA" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/SERIEA%20-%20SAMPDORIA.png",DAZN SAMPDORIA
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158787&extension=ts
 
 #EXTINF:-1 tvg-chno="298" tvg-id="SPEZIA.SerieB" tvg-name="SPEZIA" tvg-logo="https://iptv-epg.org/logos/Italy/SPEZIA.SerieB.png",DAZN SPEZIA
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158791&extension=ts
 
-#EXTINF:-1 tvg-chno="299" tvg-id="SUDTIROL.SerieB" tvg-name="SUDTIROL" tvg-logo="https://iptv-epg.org/logos/Italy/SUDTIROL.SerieB.png",DAZN SUDTIROL
+#EXTINF:-1 tvg-chno="299" tvg-id="SUDTIROL.SerieB" tvg-name="SUDTIROL" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/SERIEA%20-%20SUDTIROL.png",DAZN SUDTIROL
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158793&extension=ts
 
-#EXTINF:-1 tvg-chno="300" tvg-id="VENEZIA.SerieB" tvg-name="VENEZIA" tvg-logo="https://iptv-epg.org/logos/Italy/VENEZIA.SerieB.png",DAZN VENEZIA
+#EXTINF:-1 tvg-chno="300" tvg-id="VENEZIA.SerieB" tvg-name="VENEZIA" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/SERIEA%20-%20VENEZIA.png",DAZN VENEZIA
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1158709&extension=ts
+
 
 
 
