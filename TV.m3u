@@ -844,6 +844,142 @@ https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/pl
 #EXTINF:-1 tvg-chno="790" tvg-id="" tvg-name="Radio ZETA" tvg-logo="https://i.ibb.co/d4Q9n1qk/735-radio-zeta-it.png",Radio ZETA
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/XEx1LqlYbNic/playlist.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-chno="1001" tvg-name="Manchester United" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Manchester%20United.png",Manchester United
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=794966&extension=ts&play_token=1XNcvVM26n
+#EXTINF:-1 tvg-id="" tvg-chno="1002" tvg-name="Manchester City" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Manchester%20City.png",Manchester City
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=794965&extension=ts&play_token=HNL2PX04He
+#EXTINF:-1 tvg-id="" tvg-chno="1003" tvg-name="Liverpool" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Liverpool.png",Liverpool
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=794964&extension=ts&play_token=AoCJjZ3Fc7
+#EXTINF:-1 tvg-id="" tvg-chno="1004" tvg-name="Arsenal" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Arsenal.png",Arsenal
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=794963&extension=ts&play_token=ioGmUDvDzr
+#EXTINF:-1 tvg-id="" tvg-chno="1005" tvg-name="Chelsea" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Chelsea.png",Chelsea
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=794962&extension=ts&play_token=0kGxCyvxwU
+#EXTINF:-1 tvg-id="" tvg-chno="1006" tvg-name="Tottenham Hotspur" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Tottenham%20Hotspur.png",Tottenham Hotspur
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=794961&extension=ts&play_token=8hwbBSafXT
+#EXTINF:-1 tvg-id="" tvg-chno="1007" tvg-name="Newcastle United" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Newcastle%20United.png",Newcastle United
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=794960&extension=ts&play_token=MIpdsTAInE
+#EXTINF:-1 tvg-id="" tvg-chno="1008" tvg-name="Everton" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Everton.png",Everton
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=794959&extension=ts&play_token=xHp2o1izrO
+#EXTINF:-1 tvg-id="" tvg-chno="1009" tvg-name="Aston Villa" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Aston%20Villa.png",Aston Villa
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=794958&extension=ts&play_token=O2d05tbMme
+#EXTINF:-1 tvg-id="" tvg-chno="1010" tvg-name="AFC Bournemouth" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/AFC%20Bournemouth.png",AFC Bournemouth
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=794957&extension=ts&play_token=KMT4REqZTb
+#EXTINF:-1 tvg-id="" tvg-chno="1011" tvg-name="Brentford" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Brentford.png",Brentford
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=794956&extension=ts&play_token=faVM7OQWld
+#EXTINF:-1 tvg-id="" tvg-chno="1012" tvg-name="Brighton & Hove Albion" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Brighton%20%26%20Hove%20Albion.png",Brighton & Hove Albion
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=794955&extension=ts&play_token=xtBkDAOW7h
+#EXTINF:-1 tvg-id="" tvg-chno="1013" tvg-name="Burnley" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Burnley.png",Burnley
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=794954&extension=ts&play_token=rMuwKzJ0IN
+#EXTINF:-1 tvg-id="" tvg-chno="1014" tvg-name="Crystal Palace" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Crystal%20Palace.png",Crystal Palace
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=794953&extension=ts&play_token=UqqEY1xySH
+#EXTINF:-1 tvg-id="" tvg-chno="1015" tvg-name="Fulham" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Fulham.png",Fulham
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=794952&extension=ts&play_token=vPM86Ogitx
+#EXTINF:-1 tvg-id="" tvg-chno="1016" tvg-name="Sunderland" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Sunderland.png",Sunderland
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=794951&extension=ts&play_token=SzcmJ02CtH
+#EXTINF:-1 tvg-id="" tvg-chno="1017" tvg-name="Nottingham Forest" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Nottingham%20Forest.png",Nottingham Forest
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=794950&extension=ts&play_token=lT6vewzn9l
+#EXTINF:-1 tvg-id="" tvg-chno="1018" tvg-name="Leeds United" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Leeds%20United.png",Leeds United
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=794949&extension=ts&play_token=MpStRc4N5k
+#EXTINF:-1 tvg-id="" tvg-chno="1019" tvg-name="West Ham United" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/West%20Ham%20United.png",West Ham United
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=794948&extension=ts&play_token=a80AwLFlJ0
+#EXTINF:-1 tvg-id="" tvg-chno="1020" tvg-name="Wolverhampton Wanderers" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Wolverhampton%20Wanderers.png",Wolverhampton Wanderers
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=794947&extension=ts&play_token=0JYqlIGxoj
+#EXTINF:-1 tvg-id="" tvg-chno="1021" tvg-name="EPL 1 4K" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/_Premier%20League.png",EPL 1 4K
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1313248&extension=ts&play_token=NJUptFySnn
+#EXTINF:-1 tvg-id="" tvg-chno="1022" tvg-name="EPL 2 4K" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/_Premier%20League.png",EPL 2 4K
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1313247&extension=ts&play_token=NkE5ko7LTa
+#EXTINF:-1 tvg-id="" tvg-chno="1023" tvg-name="Burnley" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Burnley.png",Burnley
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1837570&extension=ts&play_token=wUisREbqhq
+#EXTINF:-1 tvg-id="" tvg-chno="1024" tvg-name="Birmingham City" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Birmingham%20City.png",Birmingham City
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1837551&extension=ts&play_token=WmleFQBt88
+#EXTINF:-1 tvg-id="" tvg-chno="1025" tvg-name="Blackburn Rovers" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Blackburn%20Rovers.png",Blackburn Rovers
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1837550&extension=ts&play_token=4sCDK0zuHr
+#EXTINF:-1 tvg-id="" tvg-chno="1026" tvg-name="Bolton Wanderers" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Bolton%20Wanderers.png",Bolton Wanderers
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1837549&extension=ts&play_token=LHA4SqhiGu
+#EXTINF:-1 tvg-id="" tvg-chno="1027" tvg-name="Bristol City" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Bristol%20City.png",Bristol City
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1837548&extension=ts&play_token=HxRuILaSGY
+#EXTINF:-1 tvg-id="" tvg-chno="1028" tvg-name="Cardiff City" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Cardiff%20City.png",Cardiff City
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1837547&extension=ts&play_token=YCEJ3qOwo2
+#EXTINF:-1 tvg-id="" tvg-chno="1029" tvg-name="Charlton Athletic" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Charlton%20Athletic.png",Charlton Athletic
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1837546&extension=ts&play_token=m1p5RLUprD
+#EXTINF:-1 tvg-id="" tvg-chno="1030" tvg-name="Derby County" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Derby%20County.png",Derby County
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1837545&extension=ts&play_token=ZCB1gJs4jl
+#EXTINF:-1 tvg-id="" tvg-chno="1031" tvg-name="Lincoln City" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Lincoln%20City.png",Lincoln City
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1837544&extension=ts&play_token=YhYFDFGbSb
+#EXTINF:-1 tvg-id="" tvg-chno="1032" tvg-name="Middlesbrough" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Middlesbrough.png",Middlesbrough
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1837543&extension=ts&play_token=GDnWDzwmbm
+#EXTINF:-1 tvg-id="" tvg-chno="1033" tvg-name="Millwall" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Millwall.png",Millwall
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1837542&extension=ts&play_token=3KZlK3OUvP
+#EXTINF:-1 tvg-id="" tvg-chno="1034" tvg-name="Norwich City" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Norwich%20City.png",Norwich City
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1837541&extension=ts&play_token=9Dxpj3bMTA
+#EXTINF:-1 tvg-id="" tvg-chno="1035" tvg-name="Portsmouth" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Portsmouth.png",Portsmouth
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1837540&extension=ts&play_token=j2lVWdhA6p
+#EXTINF:-1 tvg-id="" tvg-chno="1036" tvg-name="Preston North End" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Preston%20North%20End.png",Preston North End
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1837539&extension=ts&play_token=gMuW49jS7d
+#EXTINF:-1 tvg-id="" tvg-chno="1037" tvg-name="Queens Park Rangers" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Queens%20Park%20Rangers.png",Queens Park Rangers
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1837538&extension=ts&play_token=J4iRZQWUE2
+#EXTINF:-1 tvg-id="" tvg-chno="1038" tvg-name="Sheffield United" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Sheffield%20United.png",Sheffield United
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1837537&extension=ts&play_token=Bjxw3l6o4R
+#EXTINF:-1 tvg-id="" tvg-chno="1039" tvg-name="Southampton" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Southampton.png",Southampton
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1837536&extension=ts&play_token=IknTiWx3tH
+#EXTINF:-1 tvg-id="" tvg-chno="1040" tvg-name="Stoke City" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Stoke%20City.png",Stoke City
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1837535&extension=ts&play_token=0cWx4jsuq6
+#EXTINF:-1 tvg-id="" tvg-chno="1041" tvg-name="Swansea City" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Swansea%20City.png",Swansea City
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1837534&extension=ts&play_token=k5g3AwrkOY
+#EXTINF:-1 tvg-id="" tvg-chno="1042" tvg-name="Watford" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Watford.png",Watford
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1837533&extension=ts&play_token=EnkRen77IV
+#EXTINF:-1 tvg-id="" tvg-chno="1043" tvg-name="West Bromwich Albion" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/West%20Bromwich%20Albion.png",West Bromwich Albion
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1837532&extension=ts&play_token=SYhBtcnuEu
+#EXTINF:-1 tvg-id="" tvg-chno="1044" tvg-name="West Ham United" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/West%20Ham%20United.png",West Ham United
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1837531&extension=ts&play_token=2cG7AoMuNg
+#EXTINF:-1 tvg-id="" tvg-chno="1045" tvg-name="Wolverhampton Wanderers" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Wolverhampton%20Wanderers.png",Wolverhampton Wanderers
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1837530&extension=ts&play_token=kSO2alNqPV
+#EXTINF:-1 tvg-id="" tvg-chno="1046" tvg-name="Wrexham" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Wrexham.png",Wrexham
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1837529&extension=ts&play_token=FIx6J7au8x
+#EXTINF:-1 tvg-id="" tvg-chno="1047" tvg-name="Real Madrid" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Real%20Madrid.png",Real Madrid
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1314038&extension=ts&play_token=5O0NUC4Uxv
+#EXTINF:-1 tvg-id="" tvg-chno="1048" tvg-name="Barcelona" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Barcelona.png",Barcelona
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1314026&extension=ts&play_token=7LIn4vDXBq
+#EXTINF:-1 tvg-id="" tvg-chno="1049" tvg-name="Atlético Madrid" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Atl%C3%A9tico%20Madrid.png",Atlético Madrid
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1314025&extension=ts&play_token=MmJvhIEpxU
+#EXTINF:-1 tvg-id="" tvg-chno="1050" tvg-name="Athletic Club" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Athletic%20Club.png",Athletic Club
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1314024&extension=ts&play_token=uQc2Rx0cxo
+#EXTINF:-1 tvg-id="" tvg-chno="1051" tvg-name="Sevilla" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Sevilla.png",Sevilla
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1314041&extension=ts&play_token=PwgqohkoGw
+#EXTINF:-1 tvg-id="" tvg-chno="1052" tvg-name="Valencia" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Valencia.png",Valencia
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1314042&extension=ts&play_token=sBNhnOHAat
+#EXTINF:-1 tvg-id="" tvg-chno="1053" tvg-name="Villarreal" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Villarreal.png",Villarreal
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1314043&extension=ts&play_token=SfJrbpRnwz
+#EXTINF:-1 tvg-id="" tvg-chno="1054" tvg-name="Real Betis" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Real%20Betis.png",Real Betis
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1314037&extension=ts&play_token=hZUb6yeWm7
+#EXTINF:-1 tvg-id="" tvg-chno="1055" tvg-name="Real Oviedo" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/_La%20Liga.png",Real Oviedo
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1314040&extension=ts&play_token=OmREqPtttH
+#EXTINF:-1 tvg-id="" tvg-chno="1056" tvg-name="Real Sociedad" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Real%20Sociedad.png",Real Sociedad
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1314039&extension=ts&play_token=YBY6x89RWD
+#EXTINF:-1 tvg-id="" tvg-chno="1057" tvg-name="Alavés" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Alav%C3%A9s.png",Alavés
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1314023&extension=ts&play_token=ZdboO0XHUi
+#EXTINF:-1 tvg-id="" tvg-chno="1058" tvg-name="Cádiz" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/_La%20Liga.png",Cádiz
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1314027&extension=ts&play_token=IoILEHf5IV
+#EXTINF:-1 tvg-id="" tvg-chno="1059" tvg-name="Celta Vigo" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Celta%20Vigo.png",Celta Vigo
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1314028&extension=ts&play_token=gukhTPLG2c
+#EXTINF:-1 tvg-id="" tvg-chno="1060" tvg-name="Elche" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Elche.png",Elche
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1314032&extension=ts&play_token=K0JZC4Iomt
+#EXTINF:-1 tvg-id="" tvg-chno="1061" tvg-name="Espanyol" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Espanyol.png",Espanyol
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1314029&extension=ts&play_token=rjK9TyaXyO
+#EXTINF:-1 tvg-id="" tvg-chno="1062" tvg-name="Getafe" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Getafe.png",Getafe
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1314030&extension=ts&play_token=Q5Y4csuqTu
+#EXTINF:-1 tvg-id="" tvg-chno="1063" tvg-name="Girona" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/_La%20Liga.png",Girona
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1314031&extension=ts&play_token=hEyjfb7f5t
+#EXTINF:-1 tvg-id="" tvg-chno="1064" tvg-name="Levante" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Levante.png",Levante
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1314033&extension=ts&play_token=S73g80LqBk
+#EXTINF:-1 tvg-id="" tvg-chno="1065" tvg-name="Mallorca" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/_La%20Liga.png",Mallorca
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1314034&extension=ts&play_token=nNYdB939FT
+#EXTINF:-1 tvg-id="" tvg-chno="1066" tvg-name="Osasuna" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Osasuna.png",Osasuna
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1314035&extension=ts&play_token=4PfIQrajfV
+#EXTINF:-1 tvg-id="" tvg-chno="1067" tvg-name="Rayo Vallecano" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/refs/heads/main/icone_epg/Rayo%20Vallecano.png",Rayo Vallecano
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=1314036&extension=ts&play_token=VI9FR1IkRk
+
+
 
 
 
